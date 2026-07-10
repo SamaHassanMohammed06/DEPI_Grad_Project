@@ -1,0 +1,86 @@
+/* Footer.module.css */
+.footer {
+    background: linear-gradient(500deg, rgb(223, 218, 212) 0%, rgb(190, 177, 143) 50%, rgb(255, 255, 255) 100%);
+    padding: 10px;
+    border-top-left-radius: 7%;
+    border-top-right-radius: 7%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.footerContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    place-items: center;
+}
+
+.col {
+    padding-top: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.col h4 {
+    font-size: large;
+}
+
+.colItem a {
+    color: black;
+    text-decoration: none;
+}
+
+.copyRightSocialMedia {
+    padding: 10px;
+}
+
+.socialMedia {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.socialMedia p {
+    font-weight: 500;
+}
+
+.icons {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    font-size: 25px;
+}
+
+.icons li {
+    transition: all 0.3s ease-in-out;
+}
+
+.icons a {
+    color: black;
+    text-decoration: none;
+    transition: all 0.5s ease-in-out;
+}
+
+.icons a:hover {
+    color: grey;
+}
+
+.icons li:hover {
+    color: grey;
+    transform: translateY(-5px);
+}
+
+.copyRight {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    width: 100%;
+}

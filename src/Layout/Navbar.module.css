@@ -1,0 +1,365 @@
+/* Navbar.module.css */
+.nav {
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    top: 0;
+}
+
+
+nav a {
+    text-decoration: none;
+}
+
+.container {
+    width: 100%;
+    height: fit-content;
+    background: linear-gradient(500deg, rgb(223, 218, 212) 0%, rgb(190, 177, 143) 50%, rgb(255, 255, 255) 100%);
+    display: flex;
+    flex-direction: row;
+    padding: 0px 20px;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: nowrap;
+}
+
+.logo {
+    padding-left: 10px;
+}
+
+.logo a {
+    text-decoration: none;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: flex-start;
+    align-items: center;
+    color: black;
+}
+
+.logo .title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 18px;
+    padding-top: 5px;
+}
+
+.logo span {
+    font-weight: 300;
+}
+
+.logo svg {
+    width: 60px;
+    height: 60px;
+    display: block;
+}
+
+/* SEARCH — base desktop styles + transition built in */
+.search {
+    flex: 2;
+    background-color: white;
+    padding: 5px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+.searchBar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.searchBar i {
+    font-size: 20px;
+    color: rgb(91, 85, 85);
+}
+
+
+.searchIcon {
+    font-size: 27px;
+    color: black;
+    display: none !important;
+    cursor: pointer;
+}
+
+.searchBar input {
+    border-left: 1px solid black;
+    border-top: none;
+    border-bottom: none;
+    border-right: none;
+    padding: 0 20px;
+    width: 100%;
+    font-size: 20px;
+}
+
+.searchBar input:focus {
+    outline: none;
+}
+
+.navItems {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-size: 18px;
+   
+}
+
+.navLink a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    
+}
+
+.navLink p {
+    margin: 0;
+    line-height: 1;
+}
+
+.navLink svg {
+    width: 30px;
+    height: 30px;
+}
+
+/* MEGA MENU */
+.megaMenu {
+    width: 100%;
+    box-shadow: 0 6px 6px -4px rgba(0, 0, 0, 0.3);
+    background-color: white;
+    border-radius: 0 0 15px 15px;
+    padding-top: 3px;
+}
+
+.menuItems {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+.menuItem {
+    display: flex;
+    align-items: center;
+    position: relative;
+    
+}
+
+.menuItem a {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 5px;
+    align-items: center;
+    position: relative;
+    padding-bottom: 4px;
+    color: black;
+}
+
+.imgContainer {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imgContainer img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+
+/* ─────────────────────────────────────────
+   MEDIA QUERIES
+───────────────────────────────────────── */
+
+/* DESKTOP HOVER EFFECTS */
+@media(min-width: 915px) {
+    .listItem a:hover {
+        text-decoration: underline;
+    }
+
+    .menuItem:hover .listItems {
+        display: block;
+    }
+
+    .menuItem > a::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0%;
+        height: 3px;
+        background-color: currentColor;
+        transition: width 0.3s ease-in-out;
+    }
+
+    .menuItem:hover > a::after {
+        width: 100%;
+    }
+    .sideBarNav{
+        display: none;
+    }
+}
+
+
+@media(max-width: 767px) {
+
+    .nav {
+        background: linear-gradient(500deg, rgb(223, 218, 212) 0%, rgb(190, 177, 143) 50%, rgb(255, 255, 255) 100%);
+        border-radius: 0 0 15px 15px;
+    }
+
+    .container {
+        background: none;
+        flex-wrap: wrap;        
+        padding: 0 20px;
+        gap: 10px;
+    }
+
+    
+   
+
+    .logo {
+        order: 1;
+        flex: unset;   
+    }
+
+    .logo svg {
+        flex-shrink: 0;
+    }
+
+    .navItems {
+        order: 2;
+        flex: 1;
+        justify-content: flex-end;
+        gap: 5px;
+    }
+
+    .navLink svg {
+        width: 25px;
+        height: 25px;
+    }
+
+   
+    .link {
+        display: none;
+    }
+
+    
+    .searchIcon {
+        display: block !important;
+        font-size: 18px;
+    }
+
+  
+    .search {
+        order: 3;               
+        flex-basis: 100%;      
+        width: calc(100% + 40px);
+        margin: 0 -20px;
+        border-radius: 0;
+        box-sizing: border-box;
+        background-color: white;
+
+        max-height: 0;
+        padding: 0 10px;
+        overflow: hidden;
+        transition: max-height 0.35s ease, padding 0.35s ease;
+    }
+
+    .searchActive {
+        max-height: 60px;       
+        padding: 8px 10px;
+    }
+
+    /* mega menu */
+    .megaMenu {
+        background: none;
+        padding-bottom: 5px;
+    }
+
+    .menuItem {
+        background-color: white;
+        padding: 10px;
+        border-radius: 5px;
+    }
+
+    .menuItem a {
+        flex-direction: column;
+        font-size: 14px;
+    }
+
+    .imgContainer {
+        width: 60px;
+        height: 40px;
+    }
+}
+
+
+@media(max-width: 440px) {
+  .logo{
+    flex: unset;
+  }
+    .container {
+        padding: 0 10px;
+        gap: 6px;
+    }
+
+    .collapse {
+        font-size: 18px;
+    }
+
+    .logo svg {
+        width: 36px;
+        height: 36px;
+    }
+
+    .logo .title {
+        display: flex;
+        font-size: 12px;
+    }
+
+    .logo span {
+        font-size: 10px;
+    }
+  
+    .logo a {
+        gap: 8px;
+    }
+    .navLink svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    
+    .search {
+        width: calc(100% + 20px);
+        margin: 0 -10px;
+    }
+
+    .searchBar i {
+        font-size: 18px;
+    }
+
+    .menuItem {
+        padding: 5px;
+    }
+
+    .menuItem a {
+        font-size: 11px;
+    }
+
+    .imgContainer {
+        width: 50px;
+        height: 40px;
+    }
+}

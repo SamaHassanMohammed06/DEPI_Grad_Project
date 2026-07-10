@@ -1,0 +1,131 @@
+/* ── profile.css ── */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding-top: 125px;
+}
+
+/* ── Card ── */
+#profile{
+    min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.card {
+height: 80%;
+  border: solid 1px #dca689;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 40px 36px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, .08);
+  text-align: center;
+  margin: 40px auto;
+}
+
+/* Avatar circle */
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #c8a98a;
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+}
+
+h1 {
+  font-size: 20px;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+.email {
+  font-size: 14px;
+  color: #888;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ede8e2;
+  margin: 24px 0;
+}
+
+/* Info rows */
+.info {
+  text-align: left;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f4f0eb;
+  font-size: 14px;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.label {
+  color: #888;
+}
+
+.value {
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 13px;
+  background: #3d2314;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s;
+  margin-bottom: 12px;
+}
+
+.btn:hover {
+  background: #5c3520;
+}
+
+/* Sign out link */
+.logout {
+  display: block;
+  font-size: 14px;
+  color: #c0392b;
+  text-decoration: none;
+}
+
+.logout:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 32px 24px;
+  }
+  #profile{
+    margin: 0 20px;
+  }
+}

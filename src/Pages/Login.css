@@ -1,0 +1,149 @@
+/* ── login.css ── */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#login {
+  padding-top: 70px;
+  padding-bottom: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 85vh;
+}
+
+.container-login {
+  border: solid 1px #dca689;
+  background: #fff;
+  border-radius: 14px;
+  padding: 40px 36px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, .08);
+}
+
+.container-login h1 {
+  font-size: 22px;
+  color: #1a1a1a;
+  margin-bottom: 6px;
+}
+
+.sub {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 24px;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.field input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #e0d8d0;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #1a1a1a;
+  background: #faf8f5;
+  outline: none;
+  transition: border-color .2s;
+}
+
+.field input:focus {
+  border-color: #c8a98a;
+  background: #fff;
+}
+
+.field input::placeholder {
+  color: #bbb;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  margin-top: -4px;
+}
+
+.row a {
+  font-size: 13px;
+  color: #8b6348;
+  text-decoration: none;
+}
+
+.row a:hover {
+  text-decoration: underline;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #666;
+  cursor: pointer;
+}
+
+.check input {
+  accent-color: #8b6348;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.btn {
+  width: 100%;
+  padding: 13px;
+  background: #3d2314;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.btn:hover {
+  background: #5c3520;
+}
+
+.switch {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 14px;
+  color: #888;
+}
+
+.switch a {
+  color: #8b6348;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.switch a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .container-login {
+    padding: 32px 24px;
+  }
+
+  #login {
+    margin: 0 20px;
+  }
+}
