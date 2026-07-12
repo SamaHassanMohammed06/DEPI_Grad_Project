@@ -8,6 +8,8 @@ import Profile from "./Pages/Profile";
 import ProtectedRoute from "./Guards/ProtectedRoute";
 import PublicRoute from "./Guards/PublicRoute";
 import Details from "./Pages/Details";
+import { CartProvider } from "./Pages/Cartcontext";
+import Cart from "./Pages/Cart";
 
 export default function App() {
   const router = createBrowserRouter([
@@ -22,7 +24,7 @@ export default function App() {
         { index: true, element: <ProductsPage /> },
         { path: "products", element: <ProductsPage /> },
         { path: "account", element: <Profile /> },
-        { path: "cart", element: <NotFound /> },
+        { path: "cart", element: <Cart /> },
         { path: "wishlist", element: <NotFound /> },
         { path: "details/:id", element: <Details /> },
       ],
@@ -49,5 +51,9 @@ export default function App() {
     },
   ]);
 
-  return <RouterProvider router={router} />;
+  return (
+    <CartProvider>
+      <RouterProvider router={router} />
+    </CartProvider>
+  );
 }

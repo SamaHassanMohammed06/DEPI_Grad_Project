@@ -2,10 +2,15 @@ import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import axios from "axios";
 import "./Details.css";
+import { useCart } from "./Cartcontext";
 
 export default function Details() {
   const { id } = useParams();
   const [product, setProduct] = useState(null);
+
+  
+  const [quantity, setQuantity] = useState(0);
+  const { addToCart } = useCart();
 
   useEffect(() => {
     async function getProduct() {
@@ -28,6 +33,15 @@ export default function Details() {
   if (!product) return <h2>Loading...</h2>;
 
   const desc = product.description || {};
+
+const handleAdd = () => {
+  setQuantity((q) => q + 1);
+  addToCart(product, 1);
+};
+
+const handleRemove = () => {
+  setQuantity((q) => Math.max(1, q - 1));
+};
 
   return (
     <div id="wrapper">
@@ -73,11 +87,12 @@ export default function Details() {
           </p>
         </div>
 
-        <div className="buttons-container">
-          <button className="cart_btn">+</button>
-          <button className="remove_btn">-</button>
-        </div>
-      </div>
-    </div>
+      <div className="buttons-container">
+  <button className="remove_btn" onClick={handleRemove}>-</button>
+  <span>{quantity}</span>
+  <button className="cart_btn" onClick={handleAdd}>+</button>
+</div>
+</div>
+</div>
   );
 }

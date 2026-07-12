@@ -10,7 +10,21 @@
 nav a {
     text-decoration: none;
 }
+.navLink {
+  position: relative; /* anchors the badge */
+}
 
+.cartBadge {
+  position: absolute;
+  top: -6px;
+  right: 30px; /* adjust based on your icon's position */
+  background: #6B4423;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 1px 6px;
+  border-radius: 999px;
+}
 .container {
     width: 100%;
     height: fit-content;

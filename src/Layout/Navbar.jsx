@@ -1,5 +1,6 @@
 import { NavLink } from "react-router-dom";
 import { useState } from "react";
+import { useCart } from "../Pages/Cartcontext";
 import styles from "./Navbar.module.css";
 import livingRoom from "../assets/images/livingRoom.png"
 import bedroom from "../assets/images/bedroom.webp"
@@ -32,10 +33,12 @@ import curtains from "../assets/images/curtains.jpg"
 import pillows from "../assets/images/pillows.jpg"
 import lighting from "../assets/images/lighting.jpg"
 import bathroom from "../assets/images/bathroom.jpg"
+
 export default function Navbar() {
 
 
 const [isSearchOpen, setIsSearchOpen] = useState(false)
+const { cartCount } = useCart(); 
   return (
     <>
       <nav className={styles.nav}>
@@ -88,15 +91,16 @@ const [isSearchOpen, setIsSearchOpen] = useState(false)
               </NavLink>
             </li>
             <li className={styles.navLink}>
-              <NavLink to="/cart">
-                <svg xmlns="http://www.w3.org/2000/svg" width={24} height={24} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
-                  <circle cx={8} cy={21} r={1} />
-                  <circle cx={19} cy={21} r={1} />
-                  <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
-                </svg>
-                <p className={styles.link}>Cart</p>
-              </NavLink>
-            </li>
+        <NavLink to="/cart">
+       <svg xmlns="http://www.w3.org/2000/svg" width={24} height={24} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+      <circle cx={8} cy={21} r={1} />
+      <circle cx={19} cy={21} r={1} />
+      <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+    </svg>
+    {cartCount > 0 && <span className={styles.cartBadge}>{cartCount}</span>}
+    <p className={styles.link}>Cart</p>
+  </NavLink>
+</li>
           </ul>
         </div>
 
