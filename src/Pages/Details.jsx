@@ -1,11 +1,15 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import axios from "axios";
+import { useCart } from "./Cartcontext"; 
 import "./Details.css";
 
 export default function Details() {
   const { id } = useParams();
   const [product, setProduct] = useState(null);
+
+  // Extract cart management functions from your custom hook
+  const { cart, addToCart, updateQuantity, removeFromCart } = useCart();
 
   useEffect(() => {
     async function getProduct() {
@@ -29,6 +33,28 @@ export default function Details() {
 
   const desc = product.description || {};
 
+  // Find if this product is currently sitting inside the cart array
+  const cartItem = cart.find((item) => String(item.id) === String(product.id));
+  const currentQuantity = cartItem ? cartItem.quantity : 0;
+
+  // Add item or increment its quantity inside the context
+  const handleAddItem = () => {
+    if (currentQuantity < product.stock) {
+      addToCart(product, 1);
+    } else {
+      alert(`Sorry, only ${product.stock} items are available in stock.`);
+    }
+  };
+
+  // Decrement item quantity or wipe it out cleanly if it hits 0
+  const handleRemoveItem = () => {
+    if (currentQuantity > 1) {
+      updateQuantity(product.id, currentQuantity - 1);
+    } else if (currentQuantity === 1) {
+      removeFromCart(product.id);
+    }
+  };
+
   return (
     <div id="wrapper">
       <div className="img">
@@ -43,16 +69,26 @@ export default function Details() {
           ))}
         </div>
 
+        {/* First Horizontal Rule */}
+        <hr />
+
         {desc.dimensions &&
           (desc.dimensions.width_cm || desc.dimensions.height_cm || desc.dimensions.depth_cm) && (
-            <div className="dimensions">
-              <p>Dimensions:</p>
-              {desc.dimensions.width_cm && `${desc.dimensions.width_cm} width `}
-              {desc.dimensions.height_cm && `${desc.dimensions.height_cm} height `}
-              {desc.dimensions.depth_cm && `${desc.dimensions.depth_cm} depth `}
-              cm
-            </div>
+            <>
+              <div className="dimensions">
+                <p>Dimensions:</p>
+                {desc.dimensions.width_cm && `${desc.dimensions.width_cm} width `}
+                {desc.dimensions.height_cm && desc.dimensions.width_cm && " x "}
+                {desc.dimensions.height_cm && `${desc.dimensions.height_cm} height `}
+                {desc.dimensions.depth_cm && (desc.dimensions.width_cm || desc.dimensions.height_cm) && " x "}
+                {desc.dimensions.depth_cm && `${desc.dimensions.depth_cm} depth `}
+                cm
+              </div>
+              {/* Second Horizontal Rule below dimensions */}
+              <hr />
+            </>
           )}
+
         <div className="price-stock">
           <div className="price-details">
             <p>Price:</p>
@@ -68,14 +104,36 @@ export default function Details() {
               </p>
             )}
           </div>
+        
+          {/* Vertical Divider line between Price and Stock */}
+          <div className="vertical-line"></div>
+
           <p className="stock">
             <span>Stock:</span> {product.stock}
           </p>
         </div>
 
+        {/* Updated control deck containing only the functional +/- buttons */}
         <div className="buttons-container">
-          <button className="cart_btn">+</button>
-          <button className="remove_btn">-</button>
+          <button 
+            className="remove_btn" 
+            onClick={handleRemoveItem}
+            disabled={currentQuantity === 0}
+            title="Decrease quantity / Remove"
+          >
+            -
+          </button>
+          
+          <span className="details-qty-display">{currentQuantity}</span>
+          
+          <button 
+            className="cart_btn" 
+            onClick={handleAddItem}
+            disabled={product.stock === 0}
+            title="Add to cart / Increase quantity"
+          >
+            +
+          </button>
         </div>
       </div>
     </div>

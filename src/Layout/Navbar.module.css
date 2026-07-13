@@ -6,7 +6,6 @@
     top: 0;
 }
 
-
 nav a {
     text-decoration: none;
 }
@@ -77,7 +76,6 @@ nav a {
     color: rgb(91, 85, 85);
 }
 
-
 .searchIcon {
     font-size: 27px;
     color: black;
@@ -106,7 +104,6 @@ nav a {
     align-items: center;
     gap: 20px;
     font-size: 18px;
-   
 }
 
 .navLink a {
@@ -115,7 +112,6 @@ nav a {
     align-items: center;
     gap: 10px;
     color: black;
-    
 }
 
 .navLink p {
@@ -126,6 +122,34 @@ nav a {
 .navLink svg {
     width: 30px;
     height: 30px;
+}
+
+/* ─── Cart Badge Styling ─── */
+.cartIconWrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cartBadge {
+    position: absolute;
+    top: -8px;          
+    right: -10px;        
+    background-color: #8B5A3C; 
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 50%;
+    min-width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    line-height: 1;
+    pointer-events: none; 
 }
 
 /* MEGA MENU */
@@ -142,14 +166,12 @@ nav a {
     flex-direction: row;
     justify-content: space-evenly;
     align-items: center;
-    
 }
 
 .menuItem {
     display: flex;
     align-items: center;
     position: relative;
-    
 }
 
 .menuItem a {
@@ -176,9 +198,8 @@ nav a {
     border-radius: 5px;
 }
 
-
 /* ─────────────────────────────────────────
-   MEDIA QUERIES
+    MEDIA QUERIES
 ───────────────────────────────────────── */
 
 /* DESKTOP HOVER EFFECTS */
@@ -210,9 +231,7 @@ nav a {
     }
 }
 
-
 @media(max-width: 767px) {
-
     .nav {
         background: linear-gradient(500deg, rgb(223, 218, 212) 0%, rgb(190, 177, 143) 50%, rgb(255, 255, 255) 100%);
         border-radius: 0 0 15px 15px;
@@ -224,9 +243,6 @@ nav a {
         padding: 0 20px;
         gap: 10px;
     }
-
-    
-   
 
     .logo {
         order: 1;
@@ -249,20 +265,17 @@ nav a {
         height: 25px;
     }
 
-   
     .link {
         display: none;
     }
 
-    
     .searchIcon {
         display: block !important;
         font-size: 18px;
     }
 
-  
     .search {
-        order: 3;               
+        order: 3;              
         flex-basis: 100%;      
         width: calc(100% + 40px);
         margin: 0 -20px;
@@ -304,11 +317,10 @@ nav a {
     }
 }
 
-
 @media(max-width: 440px) {
-  .logo{
-    flex: unset;
-  }
+    .logo{
+        flex: unset;
+    }
     .container {
         padding: 0 10px;
         gap: 6px;
@@ -340,7 +352,6 @@ nav a {
         height: 20px;
     }
 
-    
     .search {
         width: calc(100% + 20px);
         margin: 0 -10px;

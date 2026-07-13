@@ -1,41 +1,17 @@
 import { NavLink } from "react-router-dom";
 import { useState } from "react";
+import { useCart } from "../Pages/Cartcontext"; 
 import styles from "./Navbar.module.css";
-import livingRoom from "../assets/images/livingRoom.png"
-import bedroom from "../assets/images/bedroom.webp"
-import kitchen from "../assets/images/kitchen.png"
-import office from "../assets/images/office.png"
-import lifestyle from "../assets/images/life style (1).png"
-import sofa from "../assets/images/sofa.webp"
-import chairs from "../assets/images/chairs.webp"
-import tvUnit from "../assets/images/tvUnit.jpg"
-import dining from "../assets/images/diningTable.jpg"
-import tables from "../assets/images/tables.jpg"
-import livingRoomSet from "../assets/images/livingRoomSet.avif"
-import bed from "../assets/images/bed.jpg"
-import closet from "../assets/images/closet.jpg"
-import dresser from "../assets/images/dresser.jpg"
-import drawer from "../assets/images/drawer.jpg"
-import kidBedRoom from "../assets/images/kidsBedroom.jpg"
-import bedRoomSet from "../assets/images/bedRoomSet.jpg"
-import kitchenStorage from "../assets/images/kitchenStorage.jpg"
-import kitchenTools from "../assets/images/kitchenTools.jpg"
-import fullKitchen from "../assets/images/fullKitchen.jpg"
-import desks from "../assets/images/desk.jpg"
-import officeChair from "../assets/images/chair.avif"
-import storage from "../assets/images/officeStorage.jpg"
-import library from "../assets/images/officeLibrary2.jpg"
-import outdoor from "../assets/images/outdoor.jpg"
-import mirror from "../assets/images/mirror.jpg"
-import rugs from "../assets/images/rugs.jpg"
-import curtains from "../assets/images/curtains.jpg"
-import pillows from "../assets/images/pillows.jpg"
-import lighting from "../assets/images/lighting.jpg"
-import bathroom from "../assets/images/bathroom.jpg"
+import livingRoom from "../assets/images/livingRoom.png";
+import bedroom from "../assets/images/bedroom.webp";
+import kitchen from "../assets/images/kitchen.png";
+import office from "../assets/images/office.png";
+import lifestyle from "../assets/images/life style (1).png";
+
 export default function Navbar() {
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const { cartCount } = useCart(); 
 
-
-const [isSearchOpen, setIsSearchOpen] = useState(false)
   return (
     <>
       <nav className={styles.nav}>
@@ -80,20 +56,22 @@ const [isSearchOpen, setIsSearchOpen] = useState(false)
                 <p className={styles.link}>My Account</p>
               </NavLink>
             </li>
-            <li className={styles.navLink}>
-              <NavLink to="/wishlist">
-                <svg xmlns="http://www.w3.org/2000/svg" width={24} height={24} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
-                </svg>
-              </NavLink>
-            </li>
+            
             <li className={styles.navLink}>
               <NavLink to="/cart">
-                <svg xmlns="http://www.w3.org/2000/svg" width={24} height={24} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
-                  <circle cx={8} cy={21} r={1} />
-                  <circle cx={19} cy={21} r={1} />
-                  <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
-                </svg>
+                {/* 3. حاوية الأيقونة لتثبيت موقع البادج فوقها */}
+                <div className={styles.cartIconWrapper}>
+                  <svg xmlns="http://www.w3.org/2000/svg" width={24} height={24} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+                    <circle cx={8} cy={21} r={1} />
+                    <circle cx={19} cy={21} r={1} />
+                    <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+                  </svg>
+                  
+                  {/* 4. إظهار البادج فقط لو الكارت فيه منتجات فعلاً */}
+                  {cartCount > 0 && (
+                    <span className={styles.cartBadge}>{cartCount}</span>
+                  )}
+                </div>
                 <p className={styles.link}>Cart</p>
               </NavLink>
             </li>
@@ -110,7 +88,6 @@ const [isSearchOpen, setIsSearchOpen] = useState(false)
                 </div>
                 Living Room
               </NavLink>
-              
             </li>
             <li className={styles.menuItem}>
               <NavLink to="/categories/bedroom" className={styles.text}>
@@ -119,7 +96,6 @@ const [isSearchOpen, setIsSearchOpen] = useState(false)
                 </div>
                 Bed Room
               </NavLink>
-              
             </li>
             <li className={styles.menuItem}>
               <NavLink to="/categories/kitchen" className={styles.text}>
@@ -128,7 +104,6 @@ const [isSearchOpen, setIsSearchOpen] = useState(false)
                 </div>
                 Kitchen
               </NavLink>
-             
             </li>
             <li className={styles.menuItem}>
               <NavLink to="/categories/office" className={styles.text}>
@@ -137,7 +112,6 @@ const [isSearchOpen, setIsSearchOpen] = useState(false)
                 </div>
                 Office
               </NavLink>
-             
             </li>
             <li className={styles.menuItem}>
               <NavLink to="/categories/lifestyle" className={styles.text}>
@@ -146,14 +120,10 @@ const [isSearchOpen, setIsSearchOpen] = useState(false)
                 </div>
                 Life Style
               </NavLink>
-              
             </li>
           </ul>
         </div>
       </nav>
-
-    
-      
     </>
   );
 }

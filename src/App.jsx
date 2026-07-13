@@ -8,6 +8,11 @@ import Profile from "./Pages/Profile";
 import ProtectedRoute from "./Guards/ProtectedRoute";
 import PublicRoute from "./Guards/PublicRoute";
 import Details from "./Pages/Details";
+import Home from "./Pages/Home";
+
+// Import your Cart components and Context Provider
+import Cart from "./Pages/Cart"; 
+import { CartProvider } from "./Pages/Cartcontext";
 
 export default function App() {
   const router = createBrowserRouter([
@@ -19,10 +24,11 @@ export default function App() {
         </ProtectedRoute>
       ),
       children: [
-        { index: true, element: <ProductsPage /> },
+        { index: true, element: <Home /> },
         { path: "products", element: <ProductsPage /> },
         { path: "account", element: <Profile /> },
-        { path: "cart", element: <NotFound /> },
+        // Linked the actual Cart component instead of the NotFound component
+        { path: "cart", element: <Cart /> }, 
         { path: "wishlist", element: <NotFound /> },
         { path: "details/:id", element: <Details /> },
       ],
@@ -49,5 +55,10 @@ export default function App() {
     },
   ]);
 
-  return <RouterProvider router={router} />;
+  // Wrapped the RouterProvider inside CartProvider to enable global cart state access
+  return (
+    <CartProvider>
+      <RouterProvider router={router} />
+    </CartProvider>
+  );
 }

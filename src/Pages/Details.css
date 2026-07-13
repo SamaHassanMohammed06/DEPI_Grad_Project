@@ -17,17 +17,11 @@
 }
 
 #wrapper .details {
-    border-radius: 10%;
-    height: 75%;
+    border-radius: 40px;
+    height: 70%;
     background: linear-gradient(500deg, rgb(223, 218, 212) 0%, rgb(251, 247, 237) 50%, rgb(223, 218, 212) 100%);
     flex: 1;
     text-align: center;
-}
-
-.buttons-container {
-    display: flex;
-    gap: 15px;
-    justify-content: center;
 }
 
 .img img {
@@ -35,44 +29,42 @@
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
 }
 
-.buttons-container .cart_btn,
-.buttons-container .remove_btn {
-    padding: 5px 10px;
-    width: 10px;
-    font-weight: bold;
-    font-size: 1.1em;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    border: solid 2px rgb(169, 166, 161);
-    border-radius: 10px;
-}
-
-.cart_btn:hover,
-.remove_btn:hover {
-    transform: scale(1.1);
-}
-
-.buttons-container {
-    padding: 20px;
-}
-
+/* Content Blocks Layout */
 .details .description-content,
-.details .dimensions,
-.price-stock {
-    border-top-left-radius: 20%;
-    border-bottom-right-radius: 20%;
-    border: solid 2px rgb(169, 166, 161);
+.details .dimensions {
     padding: 20px;
     margin-top: 40px;
-    box-shadow: 1px 5px 5px rgba(0, 0, 0, 0.4);
-
 }
 
 .price-stock {
     display: flex;
     justify-content: space-evenly;
+    align-items: center; 
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Horizontal Rules Styling */
+.details hr {
+    border: 0;
+    border-top: 1px solid rgb(169, 166, 161);
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+/* Vertical Divider Line Styling */
+.vertical-line {
+    border-left: 1px solid rgb(169, 166, 161);
+    height: 50px; 
+    margin: 0 10px;
+}
+
+/* Typography & Details Specifics */
+.details .dimensions p,
+.details .price-details p:nth-child(1),
+.details .stock span {
+    font-size: 1.1em;
+    font-weight: bold;
 }
 
 .details .price-details del {
@@ -82,20 +74,69 @@
 
 .details .price-details span:nth-child(3) {
     font-size: 0.7em;
-    color: rgb(228, 127, 4)
-}
-
-.details .dimensions p,
-.details .price-details p:nth-child(1),
-.details .stock span {
-    font-size: 1.1em;
-    font-weight: bold;
+    color: rgb(228, 127, 4);
 }
 
 .details .stock span {
     display: block;
 }
 
+/* Action Buttons & Quantity Display Styling */
+.buttons-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.buttons-container .cart_btn,
+.buttons-container .remove_btn {
+    padding: 0; 
+    width: 44px; 
+    height: 44px;
+    font-weight: bold;
+    font-size: 1.6em; 
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: solid 2px rgb(107, 68, 35);
+    border-radius: 50%; /* Circle look makes counter sets look much cleaner */
+    background-color: rgb(139, 90, 60);
+    color: #fff;
+    transition: all 0.2s ease;
+}
+
+.buttons-container .remove_btn {
+    background-color: transparent;
+    color: rgb(107, 68, 35);
+}
+
+.buttons-container .remove_btn:disabled {
+    border-color: rgb(190, 187, 182);
+    color: rgb(190, 187, 182);
+    cursor: not-allowed;
+    transform: none;
+}
+
+.cart_btn:hover:not(:disabled),
+.remove_btn:hover:not(:disabled) {
+    transform: scale(1.1);
+    background-color: rgb(107, 68, 35);
+    color: #fff;
+}
+
+.details-qty-display {
+    font-size: 1.4em;
+    font-weight: bold;
+    min-width: 35px;
+    text-align: center;
+    color: rgb(46, 32, 25);
+}
+
+/* Responsive Media Queries */
 @media(max-width: 1200px) {
     #wrapper {
         flex-direction: column;
@@ -103,12 +144,12 @@
 
     .img {
         margin: 0 50px;
+        width: 90%;
     }
 
     .details {
         width: 90%;
     }
-
 }
 
 @media(max-width: 500px) {
