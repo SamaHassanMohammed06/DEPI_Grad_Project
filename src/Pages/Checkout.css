@@ -1,0 +1,40 @@
+.container {
+    max-width: 900px;
+    color: #4a3c31;
+}
+
+
+.done-btn,
+.cancel-btn {
+    background-color: #8b5e3c;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    margin: 10px 5px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.done-btn:hover,
+.cancel-btn:hover {
+    background-color: #6d4a2f;
+}
+
+h2,
+h3 {
+    color: #6e3509;
+    padding-bottom: 5px;
+}
+table td {
+  vertical-align: middle !important;
+}
+
+
+
+td .item-price,
+td .item-quantity {
+    font-size: 100px;
+    font-weight: 200;
+
+}

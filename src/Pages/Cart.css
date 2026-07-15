@@ -19,7 +19,7 @@
 #cart-container h2 {
   font-size: 28px;
   color: var(--text-dark);
-  margin-bottom: 24px;
+  margin-bottom: 20px;
   font-weight: bold;
 }
 
@@ -163,19 +163,25 @@
   margin-bottom: 15px;
 }
 
-.clear-cart-btn {
+.clear-cart-btn,
+.checkout-btn {
   background: var(--brown-mid);
   color: #fff;
   border: none;
   padding: 12px 28px;
+  margin: 4px;
   border-radius: 999px;
   font-size: 15px;
   font-weight: 600;
   cursor: pointer;
   transition: background 0.2s ease;
 }
-
-.clear-cart-btn:hover {
+.clear-btn-header{
+  display: flex;
+  justify-content: space-between;
+}
+.clear-cart-btn:hover,
+.checkout-btn:hover{
   background: var(--brown-dark);
 }
 

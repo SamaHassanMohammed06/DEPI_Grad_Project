@@ -1,13 +1,14 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, useContext } from "react";
 import axios from "axios";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import "./ProductsPage.css";
+import { SearchContext } from "../Context/SearchContext";
 
-function ProductsPage() {
+
+export default function ProductsPage() {
   const [products, setProducts] = useState([]);
-  const [searchParams] = useSearchParams();
-
-  const selectedCategory = searchParams.get("cat");
+  const { categoryName } = useParams();
+  const { search } = useContext(SearchContext);
 
   useEffect(() => {
     const getProducts = async () => {
@@ -15,44 +16,57 @@ function ProductsPage() {
         const response = await axios.get(
           "https://69a6f1f02cd1d055268f64a9.mockapi.io/product"
         );
-
-        if (selectedCategory) {
+        console.log(response.data);
+        if (categoryName) {
           const filteredProducts = response.data.filter(
-            (product) => product.category === selectedCategory
+
+            (product) => product.category.toLowerCase() === categoryName.toLowerCase()
           );
           setProducts(filteredProducts);
-        } else {
+        }
+        else {
           setProducts(response.data);
         }
-
-      } catch (error) {
+      }
+      catch (error) {
         console.log(error);
       }
     };
 
     getProducts();
-  }, [selectedCategory]);
+  }, [categoryName]);
+
+  // const filteredProducts = products.filter((product) =>
+  //   product.sub_category
+  //     .toLowerCase()
+  //     .includes(search.toLowerCase())
+  // );
 
   return (
     <div id="container-prod">
-      {products && products.length > 0 ? (
+      {products.length > 0 ? (
         products.map((product) => (
           <div className="product-card" key={product.id}>
             <img
               className="prod-img"
               src={product.image}
-              alt={product.name}
             />
 
-            {product.on_sale > 0 ? (
-              <p>
-                <del>{product.price}$</del>
-                <span>{product.saled_price}$</span>
-                <span> ({product.on_sale}% OFF)</span>
-              </p>
-            ) : (
-              <p>{product.price}$</p>
-            )}
+            <div className="price-container">
+              {product.on_sale > 0 ? (
+                <div className="price-txt">
+                  <del>{product.price}$</del>
+                  <span>{product.saled_price}$</span>
+                  <br />
+                  <span id="off">({product.on_sale}% OFF)</span>
+                </div>
+              ) : (
+                <div className="price-txt">
+                  <p>{product.price}$</p>
+                  <span style={{ visibility: "hidden" }}>.</span>
+                </div>
+              )}
+            </div>
             <Link to={`/details/${product.id}`}>
               <button className="details-btn">Details</button>
             </Link>
@@ -64,5 +78,3 @@ function ProductsPage() {
     </div>
   );
 }
-
-export default ProductsPage;

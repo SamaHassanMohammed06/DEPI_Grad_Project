@@ -1,5 +1,4 @@
 .register-page {
-  font-family: system-ui, sans-serif;
   min-height: 100vh;
   display: flex;
   align-items: center;
@@ -19,7 +18,6 @@
   width: 100%;
   max-width: 420px;
   box-shadow: 0 4px 24px rgba(0, 0, 0, .08);
-  margin: 0;
 }
 
 .register-page .logo {

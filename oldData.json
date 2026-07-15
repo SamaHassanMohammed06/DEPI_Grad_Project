@@ -1,0 +1,2206 @@
+[
+  {
+    "id": 1,
+    "category": "cat_living",
+    "is_new": 1,
+    "sub_category": "sub_sofas",
+    "price": 8500,
+    "on_sale": 10,
+    "saled_price": 7650,
+    "image": "https://eg-rv.homzmart.net/catalog/product/j/o/joufurh8626_2.jpg",
+    "stock": 5,
+    "description": {
+      "text": [
+        "Modern L-shaped corner sofa in dark grey fabric.",
+        "Plush deep-seating design with yellow accent pillows.",
+        "Sturdy low-profile base for a contemporary look."
+      ],
+      "dimensions": {
+        "width_cm": 220,
+        "height_cm": 85,
+        "depth_cm": 90
+      }
+    }
+  },
+  {
+    "id": 2,
+    "category": "cat_living",
+    "is_new": 1,
+    "sub_category": "sub_sofas",
+    "price": 9200,
+    "on_sale": 0,
+    "saled_price": 9200,
+    "image": "https://eg-rv.homzmart.net/catalog/product/z/2/z2_22.jpg",
+    "stock": 3,
+    "description": {
+      "text": [
+        "Curved asymmetrical sofa in white bouclé fabric.",
+        "Soft rounded silhouette with matching circular cushions.",
+        "Minimalist organic design perfect for modern spaces."
+      ],
+      "dimensions": {
+        "width_cm": 280,
+        "height_cm": 80,
+        "depth_cm": 160
+      }
+    }
+  },
+  {
+    "id": 3,
+    "category": "cat_living",
+    "is_new": 1,
+    "sub_category": "sub_sofas",
+    "price": 7800,
+    "on_sale": 5,
+    "saled_price": 7410,
+    "image": "https://eg-rv.homzmart.net/catalog/product/a/_/a.h.fu.143.jpg",
+    "stock": 8,
+    "description": {
+      "text": [
+        "Contemporary 3-seater sofa in vibrant yellow upholstery.",
+        "Comfortable padded backrest with tapered wooden legs.",
+        "Elegant flared armrests for a classic-modern touch."
+      ],
+      "dimensions": {
+        "width_cm": 160,
+        "height_cm": 85,
+        "depth_cm": 85
+      }
+    }
+  },
+  {
+    "id": 4,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_sofas",
+    "price": 11000,
+    "on_sale": 15,
+    "saled_price": 9350,
+    "image": "https://eg-rv.homzmart.net/catalog/product/C/O/COYFSRFR573036-ENV.jpg",
+    "stock": 2,
+    "description": {
+      "text": [
+        "Sleek kidney-shaped sofa in cream textured fabric.",
+        "Seamless armless design with a smooth arched back.",
+        "High-density foam construction for premium comfort."
+      ],
+      "dimensions": {
+        "width_cm": 240,
+        "height_cm": 75,
+        "depth_cm": 95
+      }
+    }
+  },
+  {
+    "id": 5,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_chairs",
+    "price": 3500,
+    "on_sale": 0,
+    "saled_price": 3500,
+    "image": "https://eg-rv.homzmart.net/catalog/product/e/l/elostazle135.jpg",
+    "stock": 10,
+    "description": {
+      "text": [
+        "Modern teal velvet armchair.",
+        "High-density foam.",
+        "Solid wood legs with light finish."
+      ],
+      "dimensions": {
+        "width_cm": 80,
+        "height_cm": 110,
+        "depth_cm": 85
+      }
+    }
+  },
+  {
+    "id": 6,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_chairs",
+    "price": 2800,
+    "on_sale": 10,
+    "saled_price": 2520,
+    "image": "https://eg-rv.homzmart.net/catalog/product/m/o/mobmad11.jpg",
+    "stock": 12,
+    "description": {
+      "text": [
+        "Contemporary mustard yellow fabric armchair.",
+        "Comfortable padded back and seat with piping detail.",
+        "Tapered mid-century style wooden legs."
+      ],
+      "dimensions": {
+        "width_cm": 70,
+        "height_cm": 85,
+        "depth_cm": 75
+      }
+    }
+  },
+  {
+    "id": 7,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_chairs",
+    "price": 4200,
+    "on_sale": 20,
+    "saled_price": 3360,
+    "image": "https://eg-rv.homzmart.net/catalog/product/e/l/elofu15-env.jpg",
+    "stock": 4,
+    "description": {
+      "text": [
+        "Sleek light beige linen club chair.",
+        "Contoured wrap-around back and armrests.",
+        "Dark walnut-finished beech wood legs."
+      ],
+      "dimensions": {
+        "width_cm": 90,
+        "height_cm": 100,
+        "depth_cm": 90
+      }
+    }
+  },
+  {
+    "id": 8,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_chairs",
+    "price": 3100,
+    "on_sale": 0,
+    "saled_price": 3100,
+    "image": "https://eg-rv.homzmart.net/catalog/product/4/2/42861_5000xt.jpg",
+    "stock": 6,
+    "description": {
+      "text": [
+        "Curved off-white textured fabric accent chair.",
+        "Sumptuous deep seat with circular silhouette.",
+        "Built-in 360-degree swivel base."
+      ],
+      "dimensions": {
+        "width_cm": 75,
+        "height_cm": 90,
+        "depth_cm": 80
+      }
+    }
+  },
+  {
+    "id": 9,
+    "category": "cat_living",
+    "is_new": 1,
+    "sub_category": "sub_tv_units",
+    "price": 4500,
+    "on_sale": 10,
+    "saled_price": 4050,
+    "image": "https://eg-rv.homzmart.net/catalog/product/4/4/44_54.jpg",
+    "stock": 7,
+    "description": {
+      "text": [
+        "Contemporary 2-tier dark oak finish TV stand.",
+        "Open shelf design, no complex assembly required.",
+        "Sturdy engineered wood construction."
+      ],
+      "dimensions": {
+        "width_cm": 180,
+        "height_cm": 50,
+        "depth_cm": 40
+      }
+    }
+  },
+  {
+    "id": 10,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_tv_units",
+    "price": 5200,
+    "on_sale": 0,
+    "saled_price": 5200,
+    "image": "https://eg-rv.homzmart.net/catalog/product/t/a/tao.a55-env_2.jpg",
+    "stock": 5,
+    "description": {
+      "text": [
+        "Modern mid-century inspired TV console.",
+        "Functional storage with cabinets and sliding shelves.",
+        "Durable particle board with splayed wooden legs."
+      ],
+      "dimensions": {
+        "width_cm": 160,
+        "height_cm": 30,
+        "depth_cm": 35
+      }
+    }
+  },
+  {
+    "id": 11,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_tv_units",
+    "price": 3800,
+    "on_sale": 5,
+    "saled_price": 3610,
+    "image": "https://eg-rv.homzmart.net/catalog/product/b/q/bqtpb-48.jpg",
+    "stock": 9,
+    "description": {
+      "text": [
+        "Sleek low-profile floating TV console.",
+        "Integrated LED lighting and hidden storage cabinet.",
+        "High-quality MDF with matte and glossy finish."
+      ],
+      "dimensions": {
+        "width_cm": 140,
+        "height_cm": 55,
+        "depth_cm": 45
+      }
+    }
+  },
+  {
+    "id": 12,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_tv_units",
+    "price": 6000,
+    "on_sale": 15,
+    "saled_price": 5100,
+    "image": "https://eg-rv.homzmart.net/catalog/product/b/q/bqtpb-51.jpg",
+    "stock": 3,
+    "description": {
+      "text": [
+        "Elegant French-style media cabinet.",
+        "Decorative carvings and spacious drawer.",
+        "Solid pine wood frame with distressed white finish."
+      ],
+      "dimensions": {
+        "width_cm": 220,
+        "height_cm": 60,
+        "depth_cm": 45
+      }
+    }
+  },
+  {
+    "id": 13,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_tables",
+    "price": 2200,
+    "on_sale": 0,
+    "saled_price": 2200,
+    "image": "https://eg-rv.homzmart.net/catalog/product/S/T/STO.STE06.jpg",
+    "stock": 15,
+    "description": {
+      "text": [
+        "Minimalist rectangular coffee table with a smoked glass top.",
+        "Sleek black powder-coated metal frame.",
+        "Modern open-base design for a spacious feel."
+      ],
+      "dimensions": {
+        "width_cm": 80,
+        "height_cm": 45,
+        "depth_cm": 80
+      }
+    }
+  },
+  {
+    "id": 14,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_tables",
+    "price": 1800,
+    "on_sale": 10,
+    "saled_price": 1620,
+    "image": "https://eg-rv.homzmart.net/catalog/product/s/t/st.so.sts33-env_2.jpg",
+    "stock": 20,
+    "description": {
+      "text": [
+        "Industrial-style nesting coffee table set of two.",
+        "Natural wood-grain circular tops with a rustic finish.",
+        "Space-saving design with sturdy black metal rings."
+      ],
+      "dimensions": {
+        "width_cm": 100,
+        "height_cm": 40,
+        "depth_cm": 60
+      }
+    }
+  },
+  {
+    "id": 15,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_tables",
+    "price": 1500,
+    "on_sale": 0,
+    "saled_price": 1500,
+    "image": "https://eg-rv.homzmart.net/catalog/product/M/A/MANN.33.jpg",
+    "stock": 18,
+    "description": {
+      "text": [
+        "Luxury 3-piece nesting table set with marble-effect tops.",
+        "Elegant gold-finished stainless steel frames.",
+        "Versatile arrangement perfect for modern living rooms."
+      ],
+      "dimensions": {
+        "width_cm": 60,
+        "height_cm": 50,
+        "depth_cm": 60
+      }
+    }
+  },
+  {
+    "id": 16,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_tables",
+    "price": 2500,
+    "on_sale": 20,
+    "saled_price": 2000,
+    "image": "https://eg-rv.homzmart.net/catalog/product/q/i/qioop.1-env.jpg",
+    "stock": 10,
+    "description": {
+      "text": [
+        "Solid block-style wooden coffee table in walnut finish.",
+        "Minimalist thick-panel construction for a bold look.",
+        "Durable MDF material with a seamless natural wood texture."
+      ],
+      "dimensions": {
+        "width_cm": 90,
+        "height_cm": 45,
+        "depth_cm": 90
+      }
+    }
+  },
+  {
+    "id": 17,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_dining",
+    "price": 14000,
+    "on_sale": 10,
+    "saled_price": 12600,
+    "image": "https://eg-rv.homzmart.net/catalog/product/h/o/ho.a.f-1-n_4.jpg",
+    "stock": 4,
+    "description": {
+      "text": [
+        "Classic 7-piece dining set with a rectangular wood table.",
+        "Includes 6 high-back upholstered chairs in light beige.",
+        "Durable beech wood frame with a rich walnut finish."
+      ],
+      "dimensions": {
+        "width_cm": 180,
+        "height_cm": 75,
+        "depth_cm": 90
+      }
+    }
+  },
+  {
+    "id": 18,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_dining",
+    "price": 9500,
+    "on_sale": 0,
+    "saled_price": 9500,
+    "image": "https://eg-rv.homzmart.net/catalog/product/K/A/KASHZA102925-ENV.jpg",
+    "stock": 6,
+    "description": {
+      "text": [
+        "Modern 7-piece dining set with a clean-lined oak table.",
+        "Includes 6 ergonomic curved-back chairs in charcoal grey.",
+        "Minimalist design with sturdy solid wood legs."
+      ],
+      "dimensions": {
+        "width_cm": 110,
+        "height_cm": 75,
+        "depth_cm": 110
+      }
+    }
+  },
+  {
+    "id": 19,
+    "category": "cat_living",
+    "is_new": 1,
+    "sub_category": "sub_dining",
+    "price": 16500,
+    "on_sale": 15,
+    "saled_price": 14025,
+    "image": "https://eg-rv.homzmart.net/catalog/product/f/r/freepik__enhance__11519_1.jpeg",
+    "stock": 2,
+    "description": {
+      "text": [
+        "Elegant 7-piece dining set with a spacious black tabletop.",
+        "Includes 6 luxury velvet armchairs with sleek tapered legs.",
+        "Stylish contemporary design suitable for large dining rooms."
+      ],
+      "dimensions": {
+        "width_cm": 240,
+        "height_cm": 80,
+        "depth_cm": 100
+      }
+    }
+  },
+  {
+    "id": 20,
+    "category": "cat_living",
+    "is_new": 1,
+    "sub_category": "sub_dining",
+    "price": 11000,
+    "on_sale": 5,
+    "saled_price": 10450,
+    "image": "https://eg-rv.homzmart.net/catalog/product/S/A/SAMAMHFUR8274010-ENV.jpg",
+    "stock": 5,
+    "description": {
+      "text": [
+        "Chic 5-piece round dining set with a fluted pedestal base.",
+        "Includes 4 mid-century style chairs in textured cream fabric.",
+        "Compact space-saving design with a natural oak finish."
+      ],
+      "dimensions": {
+        "width_cm": 160,
+        "height_cm": 75,
+        "depth_cm": 85
+      }
+    }
+  },
+  {
+    "id": 21,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_living_sets",
+    "price": 22000,
+    "on_sale": 10,
+    "saled_price": 19800,
+    "image": "https://eg-rv.homzmart.net/catalog/product/f/r/freepik__expand__26631.jpg",
+    "stock": 3,
+    "description": {
+      "text": [
+        "Sophisticated 4-piece urban living set.",
+        "Contains: 2 Charcoal grey sofas, 1 Cream accent armchair, 1 Rectangular coffee table.",
+        "Sleek tapered legs and minimalist profile with industrial ceiling beam accents."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 22,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_living_sets",
+    "price": 28000,
+    "on_sale": 0,
+    "saled_price": 28000,
+    "image": "https://eg-rv.homzmart.net/catalog/product/f/r/freepik__expand__26631.jpg",
+    "stock": 2,
+    "description": {
+      "text": [
+        "Contemporary 4-piece motion living set.",
+        "Contains: 1 Reclining sofa, 1 Reclining loveseat, 1 Reclining armchair, 1 Circular coffee table.",
+        "Plush taupe microfiber with integrated reclining mechanisms."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 23,
+    "category": "cat_living",
+    "is_new": 0,
+    "sub_category": "sub_living_sets",
+    "price": 19500,
+    "on_sale": 5,
+    "saled_price": 18525,
+    "image": "https://eg-rv.homzmart.net/catalog/product/a/u/aurafur191139-env.jpg",
+    "stock": 4,
+    "description": {
+      "text": [
+        "Modern curvilinear living set.",
+        "Contains: 1 Curved sofa, 1 S-shaped sofa, 1 Patterned accent chair, 1 Tufted ottoman, 1 Small pouf, 1 Oval coffee table, 1 Nesting coffee table.",
+        "Minimalist design with textured boucle fabrics."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 24,
+    "category": "cat_living",
+    "is_new": 1,
+    "sub_category": "sub_living_sets",
+    "price": 32000,
+    "on_sale": 15,
+    "saled_price": 27200,
+    "image": "https://eg-rv.homzmart.net/catalog/product/f/r/freepik__expand__88168.jpg",
+    "stock": 2,
+    "description": {
+      "text": [
+        "Elegant teal 4-piece seating set.",
+        "Contains: 2 Chesterfield sofas, 1 Wingback armchair, 1 Modern coffee table.",
+        "Deep tufted velvet upholstery with floral accent pillows."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 25,
+    "category": "cat_bedroom",
+    "is_new": 1,
+    "sub_category": "sub_bed",
+    "price": 6900,
+    "on_sale": 11,
+    "saled_price": 5800,
+    "image": "https://chichomz.com/cdn/shop/products/steelfactory.B.11.jpg?v=1641303178",
+    "stock": 5,
+    "description": {
+      "text": [
+        "Black Metal Bed 160 cm",
+        "Sturdy Double Bed Frame",
+        "Modern & Durable"
+      ],
+      "dimensions": {
+        "width_cm": 195,
+        "height_cm": 160,
+        "depth_cm": 90
+      }
+    }
+  },
+  {
+    "id": 26,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_bed",
+    "price": 8500,
+    "on_sale": 0,
+    "image": "https://vitrine-furniture.com/cdn/shop/files/light-gray-bed-chic-cabotain-upholstery-for-elegance-furniture-vitrine-furniture-118650.jpg?v=1753531688&width=1946",
+    "stock": 3,
+    "description": {
+      "text": [
+        "Upholstered Gray Bed",
+        "Elegant velvet finish",
+        "Solid wood structure"
+      ],
+      "dimensions": {
+        "width_cm": 200,
+        "height_cm": 180,
+        "depth_cm": 110
+      }
+    }
+  },
+  {
+    "id": 27,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_bed",
+    "price": 7200,
+    "on_sale": 7,
+    "saled_price": 6500,
+    "image": "https://ak1.ostkcdn.com/images/products/is/images/direct/789bfd920100c4b91d59af511a41c90292f43e6d/Furniture-of-America-Beau-Midcentury-Low-Profile-Wood-Queen-Platform-Bed.jpg",
+    "stock": 8,
+    "description": {
+      "text": [
+        "Wooden Platform Bed",
+        "Minimalist Design"
+      ],
+      "dimensions": {
+        "width_cm": 200,
+        "height_cm": 140,
+        "depth_cm": 40
+      }
+    }
+  },
+  {
+    "id": 28,
+    "category": "cat_bedroom",
+    "is_new": 1,
+    "sub_category": "sub_bed",
+    "price": 9800,
+    "on_sale": 0,
+    "image": "https://m.media-amazon.com/images/I/71RJd9-1kUL._AC_SL1001_.jpg",
+    "stock": 2,
+    "description": {
+      "text": [
+        "King Size Bed Frame",
+        "Premium fabric upholstery",
+        "High headboard"
+      ],
+      "dimensions": {
+        "width_cm": 210,
+        "height_cm": 200,
+        "depth_cm": 125
+      }
+    }
+  },
+  {
+    "id": 29,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_bed",
+    "price": 5500,
+    "on_sale": 6,
+    "saled_price": 4900,
+    "image": "https://furniture123.co.uk/Images/OXF009W_2_Supersize.jpg?v=47",
+    "description": {
+      "text": [
+        "Single Guest Bed",
+        "Compact and functional",
+        "White finish"
+      ],
+      "dimensions": {
+        "width_cm": 190,
+        "height_cm": 100,
+        "depth_cm": 85
+      }
+    }
+  },
+  {
+    "id": 30,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_closet",
+    "price": 12000,
+    "on_sale": 0,
+    "image": "https://m.media-amazon.com/images/I/61MPPh5ml7L._AC_SL1000_.jpg",
+    "stock": 4,
+    "description": {
+      "text": [
+        "3-Door Wardrobe",
+        "Large storage capacity",
+        "Modern white color"
+      ],
+      "dimensions": {
+        "width_cm": 60,
+        "height_cm": 180,
+        "depth_cm": 210
+      }
+    }
+  },
+  {
+    "id": 31,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_closet",
+    "price": 5500,
+    "on_sale": 10.2,
+    "saled_price": 4480,
+    "image": "https://m.media-amazon.com/images/I/51p6tIEvreL._AC_SL1000_.jpg",
+    "stock": 2,
+    "description": {
+      "text": [
+        "Vicco Falk Wardrobe Sliding Door Cupboard Children's Chest of Drawers (Sonoma Oak)"
+      ],
+      "dimensions": {
+        "width_cm": 65,
+        "height_cm": 220,
+        "depth_cm": 220
+      }
+    }
+  },
+  {
+    "id": 32,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_closet",
+    "price": 9500,
+    "on_sale": 0,
+    "image": "https://m.media-amazon.com/images/I/61BitLaAz2L._AC_SL1500_.jpg",
+    "stock": 6,
+    "description": {
+      "text": [
+        "FURNEASER Fanciable Engineering Wood 2 Door Wardrobe Almirah for Clothes",
+        "Double Door Cabinet Closet Organizer ",
+        "Multipurpose Cupboard for Bedroom Living Room "
+      ],
+      "dimensions": {
+        "width_cm": 42,
+        "height_cm": 60,
+        "depth_cm": 180
+      }
+    }
+  },
+  {
+    "id": 33,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_closet",
+    "price": 18000,
+    "on_sale": 15,
+    "saled_price": 16500,
+    "image": "https://madesa.us/cdn/shop/files/01-MDDR0200448N-perspectiva-fundo-infinito_900x.jpg?v=1735216700",
+    "stock": 1,
+    "description": {
+      "text": [
+        "Luxury 4-Door Wardrobe",
+        "Walnut wood black finish",
+        "Multiple shelves"
+      ],
+      "dimensions": {
+        "width_cm": 60,
+        "height_cm": 240,
+        "depth_cm": 220
+      }
+    }
+  },
+  {
+    "id": 34,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_dresser",
+    "price": 17000,
+    "on_sale": 0,
+    "image": "https://m.media-amazon.com/images/I/61zPaGGUViL._AC_SL1024_.jpg",
+    "stock": 7,
+    "description": {
+      "text": [
+        "White MDF Dressing Room"
+      ],
+      "dimensions": {
+        "width_cm": 58,
+        "height_cm": 120,
+        "depth_cm": 200
+      }
+    }
+  },
+  {
+    "id": 35,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_dresser",
+    "price": 42000,
+    "on_sale": 11.5,
+    "saled_price": 30500,
+    "image": "https://eg-rv.homzmart.net/catalog/product/l/l/llllll_1.jpg",
+    "description": {
+      "text": [
+        "Black and beige MDF dressing room"
+      ],
+      "dimensions": {
+        "width_cm": 45,
+        "height_cm": 220,
+        "depth_cm": 210
+      }
+    }
+  },
+  {
+    "id": 36,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_dresser",
+    "price": 5100,
+    "on_sale": 0,
+    "image": "https://eg-rv.homzmart.net/catalog/product/m/d/md_5013_2.jpg",
+    "stock": 4,
+    "description": {
+      "text": [
+        "Dressing steel and black MDF"
+      ],
+      "dimensions": {
+        "width_cm": 40,
+        "height_cm": 150,
+        "depth_cm": 150
+      }
+    }
+  },
+  {
+    "id": 37,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_dresser",
+    "price": 34000,
+    "on_sale": 8,
+    "saled_price": 26000,
+    "image": "https://eg-rv.homzmart.net/catalog/product/s/i/sitkhm175055-env.jpg",
+    "stock": 5,
+    "description": {
+      "text": [
+        "Modern Black MDF Dressing"
+      ],
+      "dimensions": {
+        "width_cm": 50,
+        "height_cm": 150,
+        "depth_cm": 240
+      }
+    }
+  },
+  {
+    "id": 38,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_drawer",
+    "price": 4800,
+    "on_sale": 0,
+    "image": "https://m.media-amazon.com/images/I/619P2MxFwbL._AC_SL1000_.jpg",
+    "stock": 12,
+    "description": {
+      "text": [
+        "SArtiss Chest of Drawers 6 Drawer White Tallboy",
+        "Dresser Clothes Storage Cabinet Organizer Lowboy Bedside Table Bedroom Furniture Home Living Room Hallway Entryway "
+      ],
+      "dimensions": {
+        "width_cm": 40,
+        "height_cm": 85,
+        "depth_cm": 105
+      }
+    }
+  },
+  {
+    "id": 39,
+    "category": "cat_bedroom",
+    "is_new": 1,
+    "sub_category": "sub_drawer",
+    "price": 2800,
+    "on_sale": 1.5,
+    "saled_price": 2650,
+    "image": "https://m.media-amazon.com/images/I/51mpyuAA4TL._AC_SL1499_.jpg",
+    "stock": 15,
+    "description": {
+      "text": [
+        "Chest of Drawers 9 Drawers White "
+      ],
+      "dimensions": {
+        "width_cm": 40,
+        "height_cm": 40,
+        "depth_cm": 120
+      }
+    }
+  },
+  {
+    "id": 40,
+    "category": "cat_bedroom",
+    "is_new": 1,
+    "sub_category": "sub_drawer",
+    "price": 1300,
+    "on_sale": 0,
+    "image": "https://m.media-amazon.com/images/I/61BOxME7vsL._AC_SL1500_.jpg",
+    "stock": 8,
+    "description": {
+      "text": [
+        "Vida Designs Large Black Bedside Cabinet Chest of Drawers",
+        "3 Drawer With Metal Handles and Runners",
+        "Unique Anti-Bowing Drawer Support"
+      ],
+      "dimensions": {
+        "width_cm": 36,
+        "height_cm": 40,
+        "depth_cm": 56
+      }
+    }
+  },
+  {
+    "id": 41,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_drawer",
+    "price": 2400,
+    "on_sale": 1,
+    "saled_price": 2300,
+    "image": "https://m.media-amazon.com/images/I/51K7KyBFlRL._AC_SL1024_.jpg",
+    "stock": 20,
+    "description": {
+      "text": [
+        "Modern Wooden Commde",
+        "2 Drawers"
+      ],
+      "dimensions": {
+        "width_cm": 40,
+        "height_cm": 40,
+        "depth_cm": 40
+      }
+    }
+  },
+  {
+    "id": 42,
+    "category": "cat_bedroom",
+    "is_new": 1,
+    "sub_category": "sub_kids_bedroom",
+    "price": 11500,
+    "on_sale": 0,
+    "image": "https://eg-rv.homzmart.net/catalog/product/a/n/antika-d-1-env.jpg",
+    "stock": 3,
+    "description": {
+      "text": [
+        "Gray metal bunk bed",
+        "bed slat material: pine wood"
+      ],
+      "dimensions": {
+        "width_cm": 200,
+        "height_cm": 100,
+        "depth_cm": 180
+      }
+    }
+  },
+  {
+    "id": 43,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_kids_bedroom",
+    "price": 8100,
+    "on_sale": 14,
+    "saled_price": 6700,
+    "image": "https://eg-rv.homzmart.net/catalog/product/c/1/c17_21.jpg",
+    "stock": 6,
+    "description": {
+      "text": [
+        "Children's bed made of pine wood",
+        "white and beige"
+      ],
+      "dimensions": {
+        "width_cm": 90,
+        "height_cm": 70,
+        "depth_cm": 125
+      }
+    }
+  },
+  {
+    "id": 44,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_kids_bedroom",
+    "price": 10200,
+    "on_sale": 0,
+    "image": "https://eg-rv.homzmart.net/catalog/product/b/e/bedayki81553.jpg",
+    "stock": 4,
+    "description": {
+      "text": [
+        "Children's bed made of plywood,  Beige"
+      ],
+      "dimensions": {
+        "width_cm": 60,
+        "height_cm": 150,
+        "depth_cm": 80
+      }
+    }
+  },
+  {
+    "id": 45,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_kids_bedroom",
+    "price": 10500,
+    "on_sale": 1.9,
+    "saled_price": 8600,
+    "image": "https://eg-rv.homzmart.net/catalog/product/a/r/artwokid111826-env.jpg",
+    "stock": 2,
+    "description": {
+      "text": [
+        "Baby crib made of pine wood and MDF, light green and white"
+      ],
+      "dimensions": {
+        "width_cm": 120,
+        "height_cm": 120,
+        "depth_cm": 200
+      }
+    }
+  },
+  {
+    "id": 46,
+    "category": "cat_bedroom",
+    "is_new": 0,
+    "sub_category": "sub_bedroom_set",
+    "price": 15200,
+    "on_sale": 0,
+    "image": "https://m.media-amazon.com/images/I/71snqDrdREL._AC_SL1500_.jpg",
+    "stock": 2,
+    "description": {
+      "text": [
+        "Home Source Boston 4 Piece Bedroom Set Grey"
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 47,
+    "category": "cat_bedroom",
+    "is_new": 1,
+    "sub_category": "sub_bedroom_set",
+    "price": 32000,
+    "on_sale": 3.5,
+    "saled_price": 28500,
+    "image": "https://eg-rv.homzmart.net/catalog/product/f/r/freepik__enhance__11514.jpeg",
+    "stock": 1,
+    "description": {
+      "text": [
+        "Wardrobe, bed, dresser and 2 nightstands",
+        "white color"
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 48,
+    "category": "cat_bedroom",
+    "is_new": 1,
+    "sub_category": "sub_bedroom_set",
+    "price": 34500,
+    "on_sale": 0,
+    "image": "https://eg-rv.homzmart.net/catalog/product/f/r/freepik__expand__32657.jpg",
+    "stock": 3,
+    "description": {
+      "text": [
+        "EU wood bedroom set, 6 pieces - beige and white, consisting of a bed, wardrobe, 2 nightstands, dressing table and mirror"
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 49,
+    "category": "cat_kitchen",
+    "is_new": 0,
+    "sub_category": "sub_storage",
+    "price": 1060,
+    "on_sale": 13,
+    "saled_price": 925,
+    "image": "https://eg-rv.homzmart.net/catalog/product/1/0/100_83.jpg",
+    "stock": 22,
+    "description": {
+      "text": [
+        "2-tier cup holder and kitchen organizer in Brown & Black.",
+        "Natural beech wood frame with matte black MDF trays.",
+        "Top tier ideal for jars, cups, and small containers."
+      ],
+      "dimensions": {
+        "width_cm": 17,
+        "height_cm": 40,
+        "depth_cm": 30
+      }
+    }
+  },
+  {
+    "id": 50,
+    "category": "cat_kitchen",
+    "is_new": 0,
+    "sub_category": "sub_storage",
+    "price": 3309,
+    "on_sale": 13,
+    "saled_price": 2909,
+    "image": "https://eg-rv.homzmart.net/catalog/product/1/0/105_2_1_1.jpg",
+    "stock": 6,
+    "description": {
+      "text": [
+        "2-tier wooden bread box with transparent acrylic flip-up lids.",
+        "Made from natural Blanch wood in a warm brown finish.",
+        "Top compartment opens with a hinged acrylic panel for easy access."
+      ],
+      "dimensions": {
+        "width_cm": 45,
+        "height_cm": 40,
+        "depth_cm": 30
+      }
+    }
+  },
+  {
+    "id": 51,
+    "category": "cat_kitchen",
+    "is_new": 1,
+    "sub_category": "sub_storage",
+    "price": 1119,
+    "on_sale": 16,
+    "saled_price": 949,
+    "image": "https://eg-rv.homzmart.net/catalog/product/M/E/MEERCA1600310000942-ENV.jpg",
+    "stock": 30,
+    "description": {
+      "text": [
+        "4-piece porcelain storage set including Sugar, Tea, and Coffee labeled jars plus a wooden tray.",
+        "White porcelain jars with natural bamboo wood lids for an airtight seal.",
+        "Mounted on a rectangular wooden tray with a black metal handle for easy carrying."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 52,
+    "category": "cat_kitchen",
+    "is_new": 0,
+    "sub_category": "sub_storage",
+    "price": 510,
+    "on_sale": 13,
+    "saled_price": 444,
+    "image": "https://eg-rv.homzmart.net/catalog/product/e/l/elmad116.jpg",
+    "stock": 9,
+    "description": {
+      "text": [
+        "16-liter transparent plastic travel box by Elhalal.",
+        "Clear body allows easy visibility of contents without opening.",
+        "Secure snap-lock clips on both sides keep the lid firmly closed."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 53,
+    "category": "cat_kitchen",
+    "is_new": 0,
+    "sub_category": "sub_tools",
+    "price": 1025,
+    "on_sale": 12,
+    "saled_price": 904,
+    "image": "https://eg-rv.homzmart.net/catalog/product/B/R/BRIHOUS102625-ENV.jpg",
+    "stock": 9,
+    "description": {
+      "text": [
+        "8-piece Arshla stainless steel knife set with a rotating acrylic stand.",
+        "Includes chef knife, bread knife, carving knife, utility knife, paring knife, and kitchen scissors.",
+        "Available in 4 colors: Purple, Black, Blue, and White."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 54,
+    "category": "cat_kitchen",
+    "is_new": 0,
+    "sub_category": "sub_tools",
+    "price": 906,
+    "on_sale": 45,
+    "saled_price": 504,
+    "image": "https://eg-rv.homzmart.net/catalog/product/d/o/dowokit8725-env.jpg",
+    "stock": 8,
+    "description": {
+      "text": [
+        "Natural wood kitchen cutting board in beige color.",
+        "Features a slotted design ideal for slicing bread and collecting crumbs.",
+        "Durable and high-quality natural wood construction."
+      ],
+      "dimensions": {
+        "width_cm": 38,
+        "height_cm": null,
+        "depth_cm": 24
+      }
+    }
+  },
+  {
+    "id": 55,
+    "category": "cat_kitchen",
+    "is_new": 0,
+    "sub_category": "sub_tools",
+    "price": 529,
+    "on_sale": 16,
+    "saled_price": 449,
+    "image": "https://eg-rv.homzmart.net/catalog/product/M/A/MARCOKIT1500410001003-ENV.jpg",
+    "stock": 5,
+    "description": {
+      "text": [
+        "Sissoo wood cooking tools set, 4 pieces in a rich brown finish.",
+        "Includes a variety of spoons and spatulas for versatile kitchen use.",
+        "Made from high-quality, durable Sissoo wood (North Indian Rosewood)."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 56,
+    "category": "cat_kitchen",
+    "is_new": 0,
+    "sub_category": "sub_tools",
+    "price": 1070,
+    "on_sale": 44,
+    "saled_price": 606,
+    "image": "https://eg-rv.homzmart.net/catalog/product/d/o/dowokit8734-env.jpg",
+    "stock": 10,
+    "description": {
+      "text": [
+        "Sissoo wood egg holder in a natural brown finish.",
+        "Designed to hold up to 6 eggs securely.",
+        "Compact and stylish design suitable for countertop storage or fridge organization."
+      ],
+      "dimensions": {
+        "width_cm": 25,
+        "height_cm": 2,
+        "depth_cm": 15
+      }
+    }
+  },
+  {
+    "id": 57,
+    "category": "cat_kitchen",
+    "is_new": 1,
+    "sub_category": "sub_full_kitchens",
+    "price": 31100,
+    "on_sale": 25,
+    "saled_price": 23633,
+    "image": "https://eg-rv.homzmart.net/catalog/product/H/O/HOMZKIT11949-Brown.jpg",
+    "stock": 2,
+    "description": {
+      "text": [
+        "Modern full kitchen set made of high-quality MDF wood in a brown finish.",
+        "7-piece comprehensive set designed for optimal storage and space efficiency.",
+        "Features open shelving for easy access to decorative items or kitchen essentials."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 58,
+    "category": "cat_kitchen",
+    "is_new": 1,
+    "sub_category": "sub_full_kitchens",
+    "price": 58705,
+    "on_sale": 25,
+    "saled_price": 44610,
+    "image": "https://eg-rv.homzmart.net/catalog/product/h/o/homzkit11930-griege_1.jpg",
+    "stock": 12,
+    "description": {
+      "text": [
+        "Modern full kitchen made of high-quality MDF wood in a stylish Grey/Greige finish.",
+        "3-piece streamlined design perfect for contemporary homes.",
+        "Spacious lower cabinet units designed to accommodate built-in sinks and cooktops."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 59,
+    "category": "cat_kitchen",
+    "is_new": 1,
+    "sub_category": "sub_full_kitchens",
+    "price": 55720,
+    "on_sale": 27,
+    "saled_price": 41230,
+    "image": "https://eg-rv.homzmart.net/catalog/product/h/o/homzkit11940-brown.jpg",
+    "stock": 23,
+    "description": {
+      "text": [
+        "Modern full kitchen set, 6 pieces, crafted from durable MDF wood in Brown Wood finish.",
+        "Spacious base cabinets designed for seamless integration with sinks and stovetops.",
+        "Includes free shipping and is available in Brown Wood, White, Light Oak, and Grey."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 60,
+    "category": "cat_kitchen",
+    "is_new": 1,
+    "sub_category": "sub_full_kitchens",
+    "price": 50690,
+    "on_sale": 29,
+    "saled_price": 35993,
+    "image": "https://eg-rv.homzmart.net/catalog/product/h/o/homzkit11943-griege.jpg",
+    "stock": 20,
+    "description": {
+      "text": [
+        "Modern full kitchen set, 5 pieces, made from high-quality MDF wood in a trendy Greige finish.",
+        "Minimalist design featuring integrated slim handles for a sleek and seamless look.",
+        "Available in multiple color options: Greige, White, Brown Wood, and Light Oak."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 61,
+    "category": "cat_office",
+    "is_new": 0,
+    "sub_category": "sub_desks",
+    "price": 2645,
+    "on_sale": 15,
+    "saled_price": 2267,
+    "image": "https://eg-rv.homzmart.net/catalog/product/h/s/hsofle29428-1.jpg",
+    "stock": 10,
+    "description": {
+      "text": [
+        "Premium office desk crafted from Red Beech wood and high-quality Malaysian Melamine.",
+        "Sleek and modern design in a White and Beige finish, perfect for study or workspace.",
+        "Includes free shipping and is available in White, Beige, and Black options."
+      ],
+      "dimensions": {
+        "width_cm": 70,
+        "height_cm": 90,
+        "depth_cm": 50
+      }
+    }
+  },
+  {
+    "id": 62,
+    "category": "cat_office",
+    "is_new": 1,
+    "sub_category": "sub_desks",
+    "price": 7740,
+    "on_sale": 18,
+    "saled_price": 6350,
+    "image": "https://eg-rv.homzmart.net/catalog/product/d/a/da11.jpg",
+    "stock": 2,
+    "description": {
+      "text": [
+        "Modern MDF study desk designed for children and students in a vibrant White and Pink finish.",
+        "Features an integrated multi-tier hutch with shelves and a small drawer for organized storage.",
+        "Comes with free shipping and is manufactured upon demand for quality assurance."
+      ],
+      "dimensions": {
+        "width_cm": 100,
+        "height_cm": 150,
+        "depth_cm": 50
+      }
+    }
+  },
+  {
+    "id": 63,
+    "category": "cat_office",
+    "is_new": 1,
+    "sub_category": "sub_desks",
+    "price": 4900,
+    "on_sale": 10,
+    "saled_price": 4411,
+    "image": "https://eg-rv.homzmart.net/catalog/product/m/i/min.ho.5_1.jpg",
+    "stock": 3,
+    "description": {
+      "text": [
+        "Modern MDF desk in a clean white finish, perfect for study or office use.",
+        "Integrated 5-tier bookshelf unit provides extensive storage for books and decor.",
+        "Minimalist and space-saving design that fits well in corners or small rooms."
+      ],
+      "dimensions": {
+        "width_cm": 140,
+        "height_cm": 160,
+        "depth_cm": 60
+      }
+    }
+  },
+  {
+    "id": 64,
+    "category": "cat_office",
+    "is_new": 1,
+    "sub_category": "sub_desks",
+    "price": 5879,
+    "on_sale": 15,
+    "saled_price": 4993,
+    "image": "https://eg-rv.homzmart.net/catalog/product/M/A/MA.STO.23.jpg",
+    "stock": 5,
+    "description": {
+      "text": [
+        "Industrial style office desk featuring a sturdy black steel frame and a beige MDF wood top.",
+        "Includes a convenient built-in lower shelf for storing books, stationery, or computer peripherals.",
+        "Ranked #35 in Office Desks with a 4.5-star customer rating."
+      ],
+      "dimensions": {
+        "width_cm": 120,
+        "height_cm": 76,
+        "depth_cm": 60
+      }
+    }
+  },
+  {
+    "id": 65,
+    "category": "cat_office",
+    "is_new": 1,
+    "sub_category": "sub_desks",
+    "price": 5879,
+    "on_sale": 15,
+    "saled_price": 4993,
+    "image": "https://eg-rv.homzmart.net/catalog/product/M/A/MA.STO.23.jpg",
+    "stock": 5,
+    "description": {
+      "text": [
+        "Industrial style office desk featuring a sturdy black steel frame and a beige MDF wood top.",
+        "Includes a convenient built-in lower shelf for storing books, stationery, or computer peripherals.",
+        "Durable construction designed to handle heavy equipment like monitors and printers."
+      ],
+      "dimensions": {
+        "width_cm": 120,
+        "height_cm": 76,
+        "depth_cm": 60
+      }
+    }
+  },
+  {
+    "id": 66,
+    "category": "cat_office",
+    "is_new": 0,
+    "sub_category": "sub_chairs",
+    "price": 5935,
+    "on_sale": 15,
+    "saled_price": 5100,
+    "image": "https://eg-rv.homzmart.net/catalog/product/t/r/trmchb.jpg",
+    "stock": 42,
+    "description": {
+      "text": [
+        "Ergonomic metal office chair in a professional Black and Silver finish.",
+        "Breathable mesh backrest designed for comfort during long working hours.",
+        "Features a dedicated headrest and curved armrests for optimal support."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 67,
+    "category": "cat_office",
+    "is_new": 0,
+    "sub_category": "sub_chairs",
+    "price": 28810,
+    "on_sale": 10,
+    "saled_price": 25930,
+    "image": "https://eg-rv.homzmart.net/catalog/product/1/_/1_48_2.jpg",
+    "stock": 100,
+    "description": {
+      "text": [
+        "High-end ergonomic metal office chair with a full hydraulic lifting system.",
+        "Features a high-density mesh backrest and headrest for superior airflow and support.",
+        "Precision-engineered and manufactured 'Upon Demand' to meet quality standards."
+      ],
+      "dimensions": {
+        "width_cm": 65,
+        "height_cm": 110,
+        "depth_cm": 50
+      }
+    }
+  },
+  {
+    "id": 68,
+    "category": "cat_office",
+    "is_new": 1,
+    "sub_category": "sub_chairs",
+    "price": 3240,
+    "on_sale": 13,
+    "saled_price": 2820,
+    "image": "https://eg-rv.homzmart.net/catalog/product/d/h/dhfurch702-env.jpg",
+    "stock": 123,
+    "description": {
+      "text": [
+        "Practical and ergonomic plastic office chair in a classic black finish.",
+        "Equipped with fixed armrests and a sturdy 5-star swivel base with casters.",
+        "Manufactured 'Upon Demand' with free shipping included in the offer."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 69,
+    "category": "cat_office",
+    "is_new": 0,
+    "sub_category": "sub_chairs",
+    "price": 4005,
+    "on_sale": 15,
+    "saled_price": 3439,
+    "image": "https://eg-rv.homzmart.net/catalog/product/m/w/mw-07.jpg",
+    "stock": 53,
+    "description": {
+      "text": [
+        "Sturdy office chair featuring a combination of a metal frame and counter wood support.",
+        "Includes a 1-year warranty for quality assurance and long-term use.",
+        "Manufactured 'Upon Demand' with free shipping included in the current offer."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 70,
+    "category": "cat_office",
+    "is_new": 0,
+    "sub_category": "sub_storage",
+    "price": 5905,
+    "on_sale": 12,
+    "saled_price": 5255,
+    "image": "https://eg-rv.homzmart.net/catalog/product/g/r/gradw2.jpg",
+    "stock": 30,
+    "description": {
+      "text": [
+        "Modern MDF drawers unit in a clean white finish, perfect for office storage.",
+        "Highly rated (4 stars) for its practical design and functional storage space.",
+        "Manufactured 'Upon Demand' with free shipping included in the current offer."
+      ],
+      "dimensions": {
+        "width_cm": 80,
+        "height_cm": 63,
+        "depth_cm": 40
+      }
+    }
+  },
+  {
+    "id": 71,
+    "category": "cat_office",
+    "is_new": 0,
+    "sub_category": "sub_storage",
+    "price": 5845,
+    "on_sale": 15,
+    "saled_price": 5024,
+    "image": "https://eg-rv.homzmart.net/catalog/product/A/r/Ar-dr13.jpg",
+    "stock": 34,
+    "description": {
+      "text": [
+        "Modern Ar-dr13 drawer unit featuring a stylish two-tone Brown and White finish.",
+        "Ranked with a 4-star rating based on customer feedback for durability and style.",
+        "Manufactured 'Upon Demand' with free shipping included for maximum convenience."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 72,
+    "category": "cat_office",
+    "is_new": 1,
+    "sub_category": "sub_storage",
+    "price": 4040,
+    "on_sale": 13,
+    "saled_price": 3519,
+    "image": "https://eg-rv.homzmart.net/catalog/product/L/E/LECM350-ENV.jpg",
+    "stock": 25,
+    "description": {
+      "text": [
+        "High-quality Spanish MDF Melamine office drawer unit in a professional Black finish.",
+        "Offers a 13% discount, providing a total saving of EGP 521.",
+        "Manufactured 'Upon Demand' with free shipping included in the offer."
+      ],
+      "dimensions": {
+        "width_cm": 45,
+        "height_cm": 50,
+        "depth_cm": 45
+      }
+    }
+  },
+  {
+    "id": 73,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_outdoor",
+    "price": 37239,
+    "on_sale": 12,
+    "saled_price": 32771,
+    "image": "https://eg-rv.homzmart.net/catalog/product/5/1/510016_16__1.jpg",
+    "stock": 5,
+    "description": {
+      "text": [
+        " A wide, low-set outdoor fountain featuring a ribbed concrete bowl with a smooth inner basin and a bubbling center spout. Its minimalist form and textured exterior make it a striking accent for modern garden and terrace settings."
+      ],
+      "dimensions": {
+        "width_cm": 80,
+        "height_cm": 40,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 74,
+    "category": "cat_lifestyle",
+    "is_new": 1,
+    "sub_category": "sub_outdoor",
+    "price": 56190,
+    "on_sale": 10,
+    "saled_price": 50572,
+    "image": "https://eg-rv.homzmart.net/catalog/product/w/f/wf_510002_2_.jpg",
+    "stock": 3,
+    "description": {
+      "text": [
+        "A striking tall outdoor fountain with a twisting, helical stone-textured column that cascades water in a dramatic flowing spiral. A bold sculptural centerpiece for gardens, terraces, and entryways."
+      ],
+      "dimensions": {
+        "width_cm": 85,
+        "height_cm": 120,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 75,
+    "category": "cat_lifestyle",
+    "is_new": 1,
+    "sub_category": "sub_outdoor",
+    "price": 22329,
+    "on_sale": 12,
+    "saled_price": 19650,
+    "image": "https://eg-rv.homzmart.net/catalog/product/5/1/510012_12__2.jpg",
+    "stock": 3,
+    "description": {
+      "text": [
+        "A compact, barrel-shaped outdoor fountain with a rough stone texture and a decorative copper ring accent. Water bubbles gently from the top, making it a charming and rustic addition to balconies, patios, or tabletops."
+      ],
+      "dimensions": {
+        "width_cm": 45,
+        "height_cm": 65,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 76,
+    "category": "cat_lifestyle",
+    "is_new": 1,
+    "sub_category": "sub_outdoor",
+    "price": 52930,
+    "on_sale": 10,
+    "saled_price": 47639,
+    "image": "https://eg-rv.homzmart.net/catalog/product/5/1/510024_24__3.jpg",
+    "stock": 7,
+    "description": {
+      "text": [
+        "A low-profile outdoor fountain with a chunky cylindrical concrete bowl and a gentle center jet. Its raw, textured finish gives it an understated, industrial-meets-zen aesthetic — ideal for patios and garden entrances."
+      ],
+      "dimensions": {
+        "width_cm": 110,
+        "height_cm": 80,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 77,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_mirrors",
+    "price": 3249,
+    "on_sale": 24,
+    "saled_price": 2499,
+    "image": "https://eg-rv.homzmart.net/catalog/product/f/r/freepik__empty-room__65043z.jpg",
+    "stock": 10,
+    "description": {
+      "text": [
+        "A sculptural trio of frameless, pebble-shaped mirrors in varying sizes. Arranged as a wall cluster, they create an artistic, free-form display that doubles as a decorative focal point in any modern or contemporary space."
+      ],
+      "dimensions": {
+        "width_cm": 60,
+        "height_cm": 80,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 78,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_mirrors",
+    "price": 2653,
+    "on_sale": 24,
+    "saled_price": 2041,
+    "image": "https://eg-rv.homzmart.net/catalog/product/z/e/zecgzg102433.jpg",
+    "stock": 30,
+    "description": {
+      "text": [
+        "A frameless, organically shaped wall mirror with a warm LED backlight that casts a soft ambient glow — a sculptural statement piece for modern bathrooms and living spaces."
+      ],
+      "dimensions": {
+        "width_cm": 70,
+        "height_cm": 110,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 79,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_mirrors",
+    "price": 2450,
+    "on_sale": 10,
+    "saled_price": 2206,
+    "image": "https://eg-rv.homzmart.net/catalog/product/c/o/cogl1479.jpg",
+    "stock": 11,
+    "description": {
+      "text": [
+        "A large circular frameless mirror with a warm LED halo backlight that creates a soft, luminous glow around its edge. Clean, minimal, and elegant — a perfect statement piece for modern bathrooms and vanity spaces."
+      ],
+      "dimensions": {
+        "width_cm": 60,
+        "height_cm": 70,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 80,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_mirrors",
+    "price": 5870,
+    "on_sale": 10,
+    "saled_price": 5285,
+    "image": "https://eg-rv.homzmart.net/catalog/product/B/I/BIKDES22-1.jpg",
+    "stock": 22,
+    "description": {
+      "text": [
+        "Modern wooden desk with a sleek and minimalist design, perfect for home or office use. Built with durable materials and a spacious surface, it offers both style and functionality for everyday work."
+      ],
+      "dimensions": {
+        "width_cm": 60,
+        "height_cm": 170,
+        "depth_cm": 20
+      }
+    }
+  },
+  {
+    "id": 81,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_rugs",
+    "price": 25830,
+    "on_sale": 22,
+    "saled_price": 20150,
+    "image": "https://eg-rv.homzmart.net/catalog/product/a/s/asfahan5_nv9pscy_resized_2.jpg",
+    "stock": 20,
+    "description": {
+      "text": [
+        "A richly detailed classic rug featuring an ornate floral medallion centerpiece surrounded by intricate arabesques and layered borders in warm ivory, gold, navy, and terracotta tones. Finished with delicate fringe edges — a timeless piece that adds heritage and elegance to any living room or dining space."
+      ],
+      "dimensions": {
+        "width_cm": 235,
+        "height_cm": 160,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 82,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_rugs",
+    "price": 879,
+    "on_sale": 13,
+    "saled_price": 769,
+    "image": "https://eg-rv.homzmart.net/catalog/product/L/E/LEOALLE013115X75-ENV.jpg",
+    "stock": 12,
+    "description": {
+      "text": [
+        "A contemporary rug with bold, flowing curves in warm terracotta, amber, dusty blue, and blush on a soft grey background. Its fluid, painterly design makes it a statement piece for modern, eclectic, or artistic living spaces."
+      ],
+      "dimensions": {
+        "width_cm": 75,
+        "height_cm": 115,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 83,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_rugs",
+    "price": 1399,
+    "on_sale": 13,
+    "saled_price": 1230,
+    "image": "https://eg-rv.homzmart.net/catalog/product/h/g/hgkgkh.jpg",
+    "stock": 30,
+    "description": {
+      "text": [
+        "An ultra-soft, long-pile faux fur rug in soft grey, adding warmth and a cozy, luxurious feel underfoot. Perfect for bedrooms, living rooms, or nurseries where comfort meets style."
+      ],
+      "dimensions": {
+        "width_cm": 100,
+        "height_cm": 150,
+        "depth_cm": 3
+      }
+    }
+  },
+  {
+    "id": 84,
+    "category": "cat_lifestyle",
+    "is_new": 1,
+    "sub_category": "sub_rugs",
+    "price": 920,
+    "on_sale": 10,
+    "saled_price": 829,
+    "image": "https://eg-rv.homzmart.net/catalog/product/a/s/aslo_10-14-24029cr3_90x114.3.jpg",
+    "stock": 8,
+    "description": {
+      "text": [
+        " A large flat-weave rug with an all-over traditional floral pattern in muted tones of blue, rose, and taupe. Its faded, antique-inspired look effortlessly bridges classic and contemporary interiors — ideal for living rooms and open spaces. "
+      ],
+      "dimensions": {
+        "width_cm": 75,
+        "height_cm": 115,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 85,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_curtains",
+    "price": 735,
+    "on_sale": 13,
+    "saled_price": 646,
+    "image": "https://eg-rv.homzmart.net/catalog/product/b/l/bl-cafe10cm8z_hzu91fgcqwjvsats_1.jpg",
+    "stock": 15,
+    "description": {
+      "text": [
+        "Solid Blackout Curtains , Mocha Elegant rod-pocket blackout curtains in a warm mocha tone, offering light control, privacy, and a clean, tailored drape. A versatile choice for bedrooms and living rooms in both classic and contemporary settings."
+      ],
+      "dimensions": {
+        "width_cm": 140,
+        "height_cm": 260,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 86,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_curtains",
+    "price": 1969,
+    "on_sale": 16,
+    "saled_price": 1672,
+    "image": "https://eg-rv.homzmart.net/catalog/product/a/l/alw-aln_13.jpg",
+    "stock": 18,
+    "description": {
+      "text": [
+        "Tie-Up Window Curtain , Beige A single-panel tie-up curtain in soft beige, gathered at the center with a delicate tassel tieback for a relaxed, romantic look. Ideal for small windows in kitchens, bathrooms, or cozy nooks."
+      ],
+      "dimensions": {
+        "width_cm": 150,
+        "height_cm": 150,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 87,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_curtains",
+    "price": 1435,
+    "on_sale": 12,
+    "saled_price": 1269,
+    "image": "https://eg-rv.homzmart.net/catalog/product/a/l/alw-aln_15.jpg",
+    "stock": 20,
+    "description": {
+      "text": [
+        "White Floral Lace Café Curtain A delicate rod-pocket café curtain in white lace with an intricate floral pattern, softly filtering light while adding a charming, cottage-inspired touch. Perfect for kitchens, bathrooms, and small windows."
+      ],
+      "dimensions": {
+        "width_cm": 150,
+        "height_cm": 150,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 88,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_curtains",
+    "price": 1239,
+    "on_sale": 13,
+    "saled_price": 1090,
+    "image": "https://eg-rv.homzmart.net/catalog/product/t/h/thesfa16431_1_.jpg",
+    "stock": 25,
+    "description": {
+      "text": [
+        "Floral Print Grommet Curtains ,Blue & Yellow Bold grommet curtains featuring an oversized dahlia floral print in vibrant navy, yellow, and sky blue. A vivid, eye-catching choice that brings energy and personality to any living room or bedroom."
+      ],
+      "dimensions": {
+        "width_cm": 140,
+        "height_cm": 260,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 89,
+    "category": "cat_lifestyle",
+    "is_new": 1,
+    "sub_category": "sub_pillows",
+    "price": 759,
+    "on_sale": 11,
+    "saled_price": 677,
+    "image": "https://eg-rv.homzmart.net/catalog/product/B/N/BNH.DLP11.jpg",
+    "stock": 35,
+    "description": {
+      "text": [
+        "Soft White Hotel-Style Pillow ,A plush, generously filled sleeping pillow with a smooth white cotton cover, offering cloud-like comfort and support for a restful night's sleep."
+      ],
+      "dimensions": {
+        "width_cm": 70,
+        "height_cm": 50,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 90,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_pillows",
+    "price": 539,
+    "on_sale": 13,
+    "saled_price": 472,
+    "image": "https://eg-rv.homzmart.net/catalog/product/t/o/tos.ss.38-53_9.jpg",
+    "stock": 40,
+    "description": {
+      "text": [
+        "Long Body Pillow ,White Quilted A extra-long body pillow with a soft quilted cover featuring subtle embossed detailing. Ideal for full-body support, side sleepers, or as a bolster across the bed headboard."
+      ],
+      "dimensions": {
+        "width_cm": 120,
+        "height_cm": null,
+        "depth_cm": 45
+      }
+    }
+  },
+  {
+    "id": 91,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_pillows",
+    "price": 179,
+    "on_sale": 51,
+    "saled_price": 88,
+    "image": "https://eg-rv.homzmart.net/catalog/product/S/n/Sn.6223006391017.jpg",
+    "stock": 37,
+    "description": {
+      "text": [
+        "U-Shape Travel Neck Pillow , Burgundy A soft, ergonomic U-shaped neck pillow designed for head and neck support during travel or rest. Compact, lightweight, and comfortable for long journeys by plane, car, or train."
+      ],
+      "dimensions": {
+        "width_cm": 32,
+        "height_cm": 30,
+        "depth_cm": 9
+      }
+    }
+  },
+  {
+    "id": 92,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_pillows",
+    "price": 4845,
+    "on_sale": 13,
+    "saled_price": 4230,
+    "image": "https://eg-rv.homzmart.net/catalog/product/B/E/BEDIHBUN949425-env.jpg",
+    "stock": 27,
+    "description": {
+      "text": [
+        "Cooling Gel Memory Foam Pillow , Set of 2 An ergonomic contour pillow combining a memory foam base with a cooling blue gel layer for temperature regulation and pressure relief. Ideal for hot sleepers seeking orthopedic neck and spine support."
+      ],
+      "dimensions": {
+        "width_cm": 40,
+        "height_cm": 12,
+        "depth_cm": 60
+      }
+    }
+  },
+  {
+    "id": 93,
+    "category": "cat_lifestyle",
+    "is_new": 1,
+    "sub_category": "sub_lighting",
+    "price": 2309,
+    "on_sale": 13,
+    "saled_price": 2029,
+    "image": "https://eg-rv.homzmart.net/catalog/product/5/2/5216-env.jpg",
+    "stock": 32,
+    "description": {
+      "text": [
+        "Double-Tier Fabric Pendant Light , Grey A elegant ceiling pendant with a two-tier drum shade in soft grey linen, casting warm, diffused light. A refined and versatile centrepiece for living rooms, dining areas, and bedrooms."
+      ],
+      "dimensions": {
+        "width_cm": 50,
+        "height_cm": 35,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 94,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_lighting",
+    "price": 3959,
+    "on_sale": 13,
+    "saled_price": 3478,
+    "image": "https://eg-rv.homzmart.net/catalog/product/y/l/yl0061i11ub_fdw7erhftvlymbx9.jpg",
+    "stock": 25,
+    "description": {
+      "text": [
+        "Industrial Multi-Arm Pendant Light , Matte Black A bold linear ceiling light featuring angular geometric frames at staggered heights with exposed Edison bulbs. Its raw industrial design makes a striking statement over dining tables, kitchen islands, or loft spaces."
+      ],
+      "dimensions": {
+        "width_cm": 100,
+        "height_cm": 20,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 95,
+    "category": "cat_lifestyle",
+    "is_new": 1,
+    "sub_category": "sub_lighting",
+    "price": 4079,
+    "on_sale": 16,
+    "saled_price": 3461,
+    "image": "https://eg-rv.homzmart.net/catalog/product/y/l/yl0058kloxh_qor13prekruqbc9b_2.jpg",
+    "stock": 16,
+    "description": {
+      "text": [
+        "4-Light Geometric Lantern Pendant , Bronze & Gold An open rectangular cage pendant with a dark bronze frame and four exposed Edison bulbs on gold sockets. A sophisticated blend of industrial and contemporary style, perfect for entryways, dining rooms, and high-ceiling spaces."
+      ],
+      "dimensions": {
+        "width_cm": 50,
+        "height_cm": 60,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 96,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_lighting",
+    "price": 3925,
+    "on_sale": 12,
+    "saled_price": 3289,
+    "image": "https://eg-rv.homzmart.net/catalog/product/f/f/ffb05-env.jpg",
+    "stock": 20,
+    "description": {
+      "text": [
+        "Tripod Wood Lamp Set , Floor & Tabl A matching set of Scandinavian-style tripod lamps with warm walnut wooden legs and grey fabric drum shades. Available as a floor lamp and table lamp, they bring a cozy, mid-century modern touch to any living space."
+      ],
+      "dimensions": {
+        "width_cm": null,
+        "height_cm": null,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 97,
+    "category": "cat_lifestyle",
+    "is_new": 1,
+    "sub_category": "sub_bathroom",
+    "price": 3895,
+    "on_sale": 15,
+    "saled_price": 3342,
+    "image": "https://eg-rv.homzmart.net/catalog/product/2/0/2035-2.jpg",
+    "stock": 1,
+    "description": {
+      "text": [
+        "Built-In Rectangular Bathtub , White Acrylic A sleek, recessed rectangular bathtub with a smooth white acrylic interior and subtle ergonomic contours for comfortable soaking. Designed for built-in installation, it pairs beautifully with natural stone and wood bathroom settings."
+      ],
+      "dimensions": {
+        "width_cm": 80,
+        "height_cm": 55,
+        "depth_cm": 180
+      }
+    }
+  },
+  {
+    "id": 98,
+    "category": "cat_lifestyle",
+    "is_new": 1,
+    "sub_category": "sub_bathroom",
+    "price": 1669,
+    "on_sale": 13,
+    "saled_price": 1463,
+    "image": "https://eg-rv.homzmart.net/catalog/product/a/r/art.w.aw_0222-env_1.jpg",
+    "stock": 30,
+    "description": {
+      "text": [
+        "Bamboo Wall-Mounted Towel Rack with Shelf ,A practical and stylish bathroom organizer featuring a solid bamboo storage shelf above and a stainless steel hanging bar below. Keeps towels neatly stored and within easy reach."
+      ],
+      "dimensions": {
+        "width_cm": 60,
+        "height_cm": 15,
+        "depth_cm": 25
+      }
+    }
+  },
+  {
+    "id": 99,
+    "category": "cat_lifestyle",
+    "is_new": 1,
+    "sub_category": "sub_bathroom",
+    "price": 900,
+    "on_sale": 11,
+    "saled_price": 809,
+    "image": "https://eg-rv.homzmart.net/catalog/product/i/m/image-removebg-preview_2.jpg",
+    "stock": 3,
+    "description": {
+      "text": [
+        "Vialli Wall-Mounted Soap Dispenser ,White A clean, compact push-button soap dispenser designed for wall mounting in bathrooms and kitchens. Durable white plastic construction with a simple one-hand operation — ideal for homes, offices, and commercial spaces."
+      ],
+      "dimensions": {
+        "width_cm": 9,
+        "height_cm": 16,
+        "depth_cm": null
+      }
+    }
+  },
+  {
+    "id": 100,
+    "category": "cat_lifestyle",
+    "is_new": 0,
+    "sub_category": "sub_bathroom",
+    "price": 679,
+    "on_sale": 12,
+    "saled_price": 600,
+    "image": "https://eg-rv.homzmart.net/catalog/product/f/k/fkh58225.jpg",
+    "stock": 35,
+    "description": {
+      "text": [
+        "Macramé Toilet Paper Holder , Boho Wall Hanging A handcrafted cotton rope holder with wooden dowels and tassel fringe, storing up to 3 toilet paper rolls. A charming boho-chic touch for rustic and natural bathroom decor."
+      ],
+      "dimensions": {
+        "width_cm": 30,
+        "height_cm": 60,
+        "depth_cm": null
+      }
+    }
+  }
+]

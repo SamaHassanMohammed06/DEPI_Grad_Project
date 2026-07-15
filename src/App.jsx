@@ -7,12 +7,15 @@ import Login from "./Pages/Login";
 import Profile from "./Pages/Profile";
 import ProtectedRoute from "./Guards/ProtectedRoute";
 import PublicRoute from "./Guards/PublicRoute";
+import CheckoutGuard from "./Guards/CheckoutGuard";
 import Details from "./Pages/Details";
 import Home from "./Pages/Home";
+import Checkout from "./Pages/Checkout";
 
 // Import your Cart components and Context Provider
-import Cart from "./Pages/Cart"; 
-import { CartProvider } from "./Pages/Cartcontext";
+import Cart from "./Pages/Cart";
+ import { CartProvider } from "./Context/Cartcontext";
+import SearchProvider from "./Context/SearchContext";
 
 export default function App() {
   const router = createBrowserRouter([
@@ -25,12 +28,18 @@ export default function App() {
       ),
       children: [
         { index: true, element: <Home /> },
-        { path: "products", element: <ProductsPage /> },
         { path: "account", element: <Profile /> },
-        // Linked the actual Cart component instead of the NotFound component
-        { path: "cart", element: <Cart /> }, 
-        { path: "wishlist", element: <NotFound /> },
+        { path: "categories/:categoryName", element: <ProductsPage /> },
+        { path: "cart", element: <Cart /> },
         { path: "details/:id", element: <Details /> },
+        {
+          path: "checkout",
+          element: (
+            <CheckoutGuard>
+              <Checkout />
+            </CheckoutGuard>
+          )
+        },
       ],
     },
     {
@@ -54,11 +63,12 @@ export default function App() {
       element: <NotFound />,
     },
   ]);
-
-  // Wrapped the RouterProvider inside CartProvider to enable global cart state access
   return (
-    <CartProvider>
-      <RouterProvider router={router} />
-    </CartProvider>
+      <CartProvider>
+        <SearchProvider>
+          <RouterProvider router={router} />
+        </SearchProvider>
+      </CartProvider>
+
   );
 }

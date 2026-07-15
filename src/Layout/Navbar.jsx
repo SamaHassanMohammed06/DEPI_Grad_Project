@@ -1,22 +1,26 @@
 import { NavLink } from "react-router-dom";
-import { useState } from "react";
-import { useCart } from "../Pages/Cartcontext"; 
+import { useState , useContext  } from "react";
+import { useCart } from "../Context/Cartcontext";
 import styles from "./Navbar.module.css";
 import livingRoom from "../assets/images/livingRoom.png";
 import bedroom from "../assets/images/bedroom.webp";
 import kitchen from "../assets/images/kitchen.png";
 import office from "../assets/images/office.png";
 import lifestyle from "../assets/images/life style (1).png";
+import { SearchContext } from "../Context/SearchContext";
+
+
 
 export default function Navbar() {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
-  const { cartCount } = useCart(); 
+  const { cartCount } = useCart();
+  const { search, setSearch } = useContext(SearchContext);
 
   return (
     <>
       <nav className={styles.nav}>
         <div className={styles.container}>
-         
+
           <div className={styles.logo}>
             <NavLink to="/">
               <svg
@@ -37,10 +41,16 @@ export default function Navbar() {
               </p>
             </NavLink>
           </div>
-          <div className={`${styles.search} ${isSearchOpen ? styles.searchActive : ''}`}>
+          <div className={`${styles.search} ${isSearchOpen ? styles.searchActive : ""}`}>
             <form className={styles.searchBar}>
               <i className="fa-solid fa-magnifying-glass" />
-              <input type="search" name="search" placeholder="What are you looking for ?" />
+              <input
+                type="search"
+                name="search"
+                placeholder="What are you looking for ?"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+              />
             </form>
           </div>
           <ul className={styles.navItems}>
@@ -56,7 +66,7 @@ export default function Navbar() {
                 <p className={styles.link}>My Account</p>
               </NavLink>
             </li>
-            
+
             <li className={styles.navLink}>
               <NavLink to="/cart">
                 {/* 3. حاوية الأيقونة لتثبيت موقع البادج فوقها */}
@@ -66,7 +76,7 @@ export default function Navbar() {
                     <circle cx={19} cy={21} r={1} />
                     <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
                   </svg>
-                  
+
                   {/* 4. إظهار البادج فقط لو الكارت فيه منتجات فعلاً */}
                   {cartCount > 0 && (
                     <span className={styles.cartBadge}>{cartCount}</span>
@@ -82,7 +92,7 @@ export default function Navbar() {
         <div className={styles.megaMenu}>
           <ul className={styles.menuItems}>
             <li className={styles.menuItem}>
-              <NavLink to="/categories/living" className={styles.text}>
+              <NavLink to="/categories/living room" className={styles.text}>
                 <div className={styles.imgContainer}>
                   <img src={livingRoom} alt="living Room" />
                 </div>
@@ -114,7 +124,7 @@ export default function Navbar() {
               </NavLink>
             </li>
             <li className={styles.menuItem}>
-              <NavLink to="/categories/lifestyle" className={styles.text}>
+              <NavLink to="/categories/life style" className={styles.text}>
                 <div className={styles.imgContainer}>
                   <img src={lifestyle} alt="life style" />
                 </div>

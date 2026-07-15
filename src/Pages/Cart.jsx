@@ -1,4 +1,4 @@
-import { useCart } from "./Cartcontext";
+import { useCart } from "../Context/Cartcontext";
 import { Link } from "react-router-dom";
 import "./Cart.css";
 
@@ -11,31 +11,33 @@ function Cart() {
         <i className="fa-solid fa-cart-shopping"></i>
         <h2>Your cart is empty</h2>
         <p>Looks like you haven't added any items yet.</p>
-        <Link to="/products" className="shop-now-btn">Shop Now</Link>
+        <Link to="/" className="shop-now-btn">Shop Now</Link>
       </div>
     );
   }
 
   return (
     <div id="cart-container">
-      <h2>Shopping Cart</h2>
-      
+      <div className="clear-btn-header">
+        <h2>Shopping Cart</h2>
+        <button className="clear-cart-btn" onClick={clearCart}>Clear Cart</button>
+      </div>
       <div className="cart-items-wrapper">
         {cart.map((item) => {
           // التعامل المرن مع الوصف سواء كان String أو Object قادم من الـ API
-          const shortDesc = typeof item.description === 'string' 
-            ? item.description 
+          const shortDesc = typeof item.description === 'string'
+            ? item.description
             : item.description?.text?.[0] || "";
 
           return (
             // إضافة الـ key هنا مهم جداً للـ React Performance
-            <div className="cart-item" key={item.id}> 
+            <div className="cart-item" key={item.id}>
               <img src={item.image} alt={item.name} />
 
               <div className="cart-item-info">
-                <p className="cart-item-name">{item.name}</p> 
+                <p className="cart-item-name">{item.name}</p>
                 {shortDesc && <p className="cart-item-desc">{shortDesc}</p>}
-              </div> 
+              </div>
 
               <p className="cart-item-price">
                 {(item.saled_price || item.price)}$
@@ -57,8 +59,9 @@ function Cart() {
 
       <div className="cart-summary">
         <h3>Total: {cartTotal.toFixed(2)}$</h3>
-        <button className="clear-cart-btn" onClick={clearCart}>Clear Cart</button>
-      </div>
+        <Link to="/checkout">
+          <button className="checkout-btn">CheckOut</button>
+        </Link>      </div>
     </div>
   );
 }

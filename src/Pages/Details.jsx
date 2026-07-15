@@ -1,12 +1,13 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import axios from "axios";
-import { useCart } from "./Cartcontext"; 
+import { useCart } from "../Context/Cartcontext";
 import "./Details.css";
 
 export default function Details() {
   const { id } = useParams();
   const [product, setProduct] = useState(null);
+
 
   // Extract cart management functions from your custom hook
   const { cart, addToCart, updateQuantity, removeFromCart } = useCart();
@@ -104,30 +105,28 @@ export default function Details() {
               </p>
             )}
           </div>
-        
-          {/* Vertical Divider line between Price and Stock */}
-          <div className="vertical-line"></div>
+
+          {/* <div className="vertical-line"></div>
 
           <p className="stock">
             <span>Stock:</span> {product.stock}
-          </p>
+          </p> */}
         </div>
 
-        {/* Updated control deck containing only the functional +/- buttons */}
         <div className="buttons-container">
-          <button 
-            className="remove_btn" 
+          <button
+            className="remove_btn"
             onClick={handleRemoveItem}
             disabled={currentQuantity === 0}
             title="Decrease quantity / Remove"
           >
             -
           </button>
-          
+
           <span className="details-qty-display">{currentQuantity}</span>
-          
-          <button 
-            className="cart_btn" 
+
+          <button
+            className="cart_btn"
             onClick={handleAddItem}
             disabled={product.stock === 0}
             title="Add to cart / Increase quantity"
